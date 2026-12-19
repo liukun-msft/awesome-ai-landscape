@@ -1,20 +1,45 @@
 name: Pinecone
 slug: pinecone
 repo: pinecone-io/pinecone-python-client
+repo_note: Stars reflect pinecone-io/pinecone-python-client (database engine is proprietary)
 website: https://www.pinecone.io
 category: infra
-tags: [vector-database, managed, cloud, search]
+subcategory: vector-db
+type: commercial
+language:
+  - API
+  - Python
+  - TypeScript
+license: Proprietary
+pricing: freemium
+tags:
+  - vector-database
+  - managed
+  - cloud
+  - search
 difficulty: beginner
 status: active
 review: |
   Fully managed vector database designed for high-performance similarity search at scale.
   Zero infrastructure management with a simple API and generous free tier.
   Best for teams wanting production vector search without managing infrastructure.
+pros:
+  - True zero-ops serverless scaling with predictable low latency and enterprise SLAs
+  - Built-in sparse/dense hybrid search and hosted rerankers
+  - Clean SDKs and fast onboarding with generous starter tier
+cons:
+  - Closed-source cloud-only — no self-hosting or local offline Docker mode
+  - Can become pricier than self-hosted Qdrant or pgvector at high query volume
+best_for: Teams prioritizing zero infrastructure ops and managed enterprise reliability
+avoid_when: You need open-source self-hosting, air-gapped deployment, or relational SQL joins
 use_cases:
   - vector-search
   - rag
   - semantic-search
 related:
-  - chromadb
-  - weaviate
   - qdrant
+  - weaviate
+  - pgvector
+  - milvus
+  - chromadb
+last_verified: 2026-12

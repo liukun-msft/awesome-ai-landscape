@@ -3,18 +3,43 @@ slug: langgraph
 repo: langchain-ai/langgraph
 website: https://langchain-ai.github.io/langgraph/
 category: framework
-tags: [agents, state-machine, graph, python, typescript]
+subcategory: agent
+type: open-source
+language:
+  - Python
+  - TypeScript
+license: MIT
+pricing: open-source
+tags:
+  - agents
+  - state-machine
+  - graph
+  - python
+  - typescript
 difficulty: intermediate
 status: active
 review: |
   Framework for building stateful, multi-step agent workflows as graphs.
   Provides fine-grained control over agent loops with persistence and human-in-the-loop.
   Best for production agent systems that need reliable state management and control flow.
+pros:
+  - Explicit state-machine graphs eliminate unpredictable runaway agent loops
+  - Built-in checkpointing, durable execution, streaming, and human-in-the-loop interrupts
+  - Works well for cyclic multi-agent workflows in both Python and TypeScript
+cons:
+  - Steeper learning curve than simple ReAct loops for trivial single-step tasks
+  - LangGraph Platform commercial features can feel tied to LangChain ecosystem
+best_for: Production agents requiring deterministic control flow, persistence, and human approval gates
+avoid_when: You only need a simple single-prompt or lightweight tool-calling endpoint
 use_cases:
   - agents
   - workflow
   - multi-agent
 related:
   - langchain
+  - pydantic-ai
   - crewai
   - autogen
+  - openai-agents-sdk
+  - mastra
+last_verified: 2026-12

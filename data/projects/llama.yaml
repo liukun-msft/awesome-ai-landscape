@@ -1,20 +1,43 @@
-name: Llama
+name: Meta Llama
 slug: llama
 repo: meta-llama/llama-models
 website: https://llama.meta.com
 category: llm
-tags: [open-source, meta, local, fine-tuning]
+subcategory: open-source
+type: open-weights
+language:
+  - Python
+license: Llama Community License
+pricing: open-source
+tags:
+  - open-source
+  - meta
+  - local
+  - fine-tuning
 difficulty: intermediate
 status: active
 review: |
   Meta's open-weight LLM family, the most popular base for fine-tuning and local deployment.
   Llama 3 offers competitive performance with full weights available for commercial use.
   Best for teams wanting full control over model weights and deployment.
+pros:
+  - Broadest fine-tuning, quantization, and inference engine support across the industry
+  - Available from small edge-friendly sizes to frontier-scale models
+  - Supported day-zero by Ollama, vLLM, SGLang, and llama.cpp
+cons:
+  - Custom community license (not OSI MIT/Apache) has MAU and naming restrictions
+  - Non-English multilingual quality can trail Qwen on Asian languages
+best_for: Self-hosted open-weight deployments and custom fine-tuning with maximum tooling compatibility
+avoid_when: You strictly require an OSI-approved MIT/Apache-2.0 license without usage clauses
 use_cases:
   - fine-tuning
   - local-deployment
   - reasoning
 related:
   - ollama
-  - mistral
   - vllm
+  - llamacpp
+  - mistral
+  - qwen
+  - deepseek
+last_verified: 2026-12

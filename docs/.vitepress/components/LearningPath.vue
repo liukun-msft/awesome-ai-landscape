@@ -12,10 +12,15 @@ defineProps<{
   steps: Step[];
 }>();
 
-const projectMap = new Map(allData.projects.map((p: any) => [p.slug, p]));
+const projectMap = new Map((allData as any).projects.map((p: any) => [p.slug, p]));
 
-function getProjectName(slug: string): string {
-  return (projectMap.get(slug) as any)?.name || slug;
+function getProject(slug: string): any {
+  return projectMap.get(slug);
+}
+
+function formatStars(count: number): string {
+  if (count >= 1000) return `${(count / 1000).toFixed(1)}k`;
+  return String(count);
 }
 </script>
 
@@ -27,18 +32,23 @@ function getProjectName(slug: string): string {
         <div v-if="i < steps.length - 1" class="step-line"></div>
       </div>
       <div class="step-content">
-        <h3>{{ step.title }}</h3>
+        <h3>Step {{ i + 1 }}: {{ step.title }}</h3>
+        <p class="step-note">{{ step.note }}</p>
         <div class="step-projects" v-if="step.projects.length > 0">
           <a
             v-for="slug in step.projects"
             :key="slug"
             :href="withBase(`/projects/${slug}`)"
-            class="step-project-link"
+            class="step-project-card"
+            :title="getProject(slug)?.best_for || ''"
           >
-            {{ getProjectName(slug) }}
+            <span class="proj-name">{{ getProject(slug)?.name || slug }}</span>
+            <span class="proj-meta" v-if="getProject(slug)">
+              <template v-if="getProject(slug).type === 'commercial'">Commercial</template>
+              <template v-else>⭐ {{ formatStars(getProject(slug).stars) }}</template>
+            </span>
           </a>
         </div>
-        <p class="step-note">{{ step.note }}</p>
       </div>
     </div>
   </div>
@@ -46,33 +56,32 @@ function getProjectName(slug: string): string {
 
 <style scoped>
 .learning-path {
-  margin: 24px 0;
+  margin: 28px 0;
 }
 
 .step {
   display: flex;
   gap: 16px;
-  margin-bottom: 8px;
 }
 
 .step-indicator {
   display: flex;
   flex-direction: column;
   align-items: center;
-  min-width: 36px;
+  min-width: 38px;
 }
 
 .step-number {
-  width: 36px;
-  height: 36px;
+  width: 38px;
+  height: 38px;
   border-radius: 50%;
   background: var(--vp-c-brand-1);
-  color: white;
+  color: #fff;
   display: flex;
   align-items: center;
   justify-content: center;
   font-weight: 700;
-  font-size: 0.9em;
+  font-size: 0.95em;
   flex-shrink: 0;
 }
 
@@ -80,43 +89,58 @@ function getProjectName(slug: string): string {
   width: 2px;
   flex: 1;
   background: var(--vp-c-divider);
-  margin: 4px 0;
+  margin: 6px 0;
 }
 
 .step-content {
-  padding-bottom: 24px;
+  flex: 1;
+  padding-bottom: 28px;
 }
 
 .step-content h3 {
-  margin: 4px 0 8px;
+  margin: 6px 0 8px;
+  font-size: 1.15em;
+}
+
+.step-note {
+  font-size: 0.93em;
+  color: var(--vp-c-text-2);
+  margin: 0 0 12px;
+  line-height: 1.6;
 }
 
 .step-projects {
   display: flex;
   gap: 8px;
   flex-wrap: wrap;
-  margin-bottom: 8px;
 }
 
-.step-project-link {
-  padding: 4px 12px;
-  border-radius: 14px;
+.step-project-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-1);
+  font-size: 0.86em;
+  text-decoration: none;
+  transition: all 0.15s;
+}
+
+.step-project-card:hover {
+  border-color: var(--vp-c-brand-1);
   background: var(--vp-c-brand-soft);
   color: var(--vp-c-brand-1);
-  font-size: 0.85em;
-  text-decoration: none;
-  font-weight: 500;
 }
 
-.step-project-link:hover {
-  background: var(--vp-c-brand-1);
-  color: white;
+.proj-name {
+  font-weight: 600;
 }
 
-.step-note {
-  font-size: 0.9em;
+.proj-meta {
+  font-size: 0.82em;
   color: var(--vp-c-text-2);
-  margin: 0;
-  line-height: 1.5;
 }
 </style>

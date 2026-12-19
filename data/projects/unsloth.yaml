@@ -1,0 +1,48 @@
+name: Unsloth
+slug: unsloth
+repo: unslothai/unsloth
+website: https://unsloth.ai
+category: infra
+subcategory: serving
+type: open-source
+language:
+  - Python
+license: Apache-2.0
+pricing: freemium
+tags:
+  - fine-tuning
+  - lora
+  - rl
+  - gpu
+  - python
+difficulty: intermediate
+status: active
+review: >
+  High-efficiency LLM fine-tuning and RL (GRPO/DPO) library using custom Triton kernels for ~2x faster
+  training and ~70% less VRAM.
+
+  Enables fine-tuning Llama, Qwen, DeepSeek, and Gemma models on free Colab or single consumer GPUs and
+  exporting straight to GGUF/Ollama/vLLM.
+
+  Best starting point for practical open-model fine-tuning.
+pros:
+  - Cuts VRAM requirements dramatically so 8B–32B LoRA/QLoRA runs fit on a single GPU
+  - One-line export directly to GGUF (Ollama/llama.cpp) or Hugging Face / vLLM formats
+  - Excellent Colab notebooks covering SFT, DPO, and GRPO reasoning fine-tuning
+cons:
+  - Free open-source tier focuses on single-GPU setups (multi-GPU distributed training is commercial)
+  - Custom kernels occasionally lag brand-new architectures by a few days
+best_for: ML engineers and indie devs fine-tuning open models on single GPUs quickly and cheaply
+avoid_when: Prompt engineering or RAG already solves your task (always try RAG before fine-tuning)
+use_cases:
+  - fine-tuning
+  - rl-training
+  - model-customization
+related:
+  - transformers
+  - ollama
+  - llamacpp
+  - vllm
+  - llama
+  - qwen
+last_verified: 2026-12

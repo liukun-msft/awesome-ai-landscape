@@ -1,0 +1,46 @@
+name: GitHub MCP Server
+slug: github-mcp-server
+repo: github/github-mcp-server
+website: https://github.com/github/github-mcp-server
+category: mcp
+subcategory: server
+type: open-source
+language:
+  - Go
+license: MIT
+pricing: open-source
+tags:
+  - mcp
+  - github
+  - go
+  - devops
+  - pull-requests
+difficulty: beginner
+status: active
+review: >
+  GitHub official Go-based MCP server exposing issues, pull requests, code search, Actions workflows, and
+  security alerts to AI agents.
+
+  Supports fine-grained toolset filtering and both local Docker/binary and remote hosted modes.
+
+  Essential bridge for connecting coding and DevOps agents directly to GitHub workflows.
+pros:
+  - First-party maintained by GitHub with fast single-binary Go runtime
+  - Granular toolset flags (`--toolsets`) prevent bloating the LLM context window
+  - Covers repos, PR reviews, CI workflow logs, code scanning, and issues
+cons:
+  - Enabling all toolsets at once consumes significant prompt tokens
+  - Requires careful PAT/OAuth scope hygiene to avoid unintended writes
+best_for: Automating PR reviews, issue triage, and CI failure investigation from MCP clients
+avoid_when: Simple local `gh` CLI commands already cover your lightweight terminal workflow
+use_cases:
+  - devops
+  - coding
+  - automation
+related:
+  - mcp-servers
+  - claude-code
+  - cursor
+  - cline
+  - mcp-go
+last_verified: 2026-12

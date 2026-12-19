@@ -1,0 +1,47 @@
+name: Mem0
+slug: mem0
+repo: mem0ai/mem0
+website: https://mem0.ai
+category: skill
+subcategory: retrieval
+type: open-source
+language:
+  - Python
+  - TypeScript
+license: Apache-2.0
+pricing: freemium
+tags:
+  - memory
+  - personalization
+  - agents
+  - rag
+  - graph
+difficulty: beginner
+status: active
+review: >
+  Universal memory layer for AI agents that extracts, consolidates, and retrieves persistent user and session
+  context.
+
+  Combines vector and optional graph storage to keep agents personalized while slashing prompt token bloat.
+
+  Best drop-in building block for stateful, long-lived AI assistants.
+pros:
+  - Automatically extracts, deduplicates, and updates user/session/agent facts across conversations
+  - Cuts token usage significantly compared to stuffing full chat history into prompts
+  - Supports vector + graph memory backends (Qdrant, pgvector, Neo4j) with MCP integration
+cons:
+  - Adds extra LLM extraction calls per turn (watch latency and cost on high-frequency chats)
+  - Complex domain memory schemas still require tuning extraction prompts
+best_for: Personal assistants, customer support bots, and coding agents that must remember user preferences over time
+avoid_when: Your app is stateless or only needs static document RAG
+use_cases:
+  - agent-memory
+  - personalization
+  - chatbot
+related:
+  - langgraph
+  - qdrant
+  - pgvector
+  - crewai
+  - pydantic-ai
+last_verified: 2026-12

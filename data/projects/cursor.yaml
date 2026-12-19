@@ -1,16 +1,41 @@
 name: Cursor
 slug: cursor
 repo: getcursor/cursor
+repo_note: Stars reflect getcursor/cursor issue tracker (IDE is proprietary)
 website: https://cursor.com
 category: agent
-tags: [coding, ide, agent, editor]
+subcategory: coding
+type: commercial
+language:
+  - IDE
+license: Proprietary
+pricing: freemium
+tags:
+  - coding
+  - ide
+  - agent
+  - editor
 difficulty: beginner
 status: active
 review: |
   AI-first code editor built on VS Code with deep model integration.
   Best for developers who want AI assistance directly in their IDE.
   Supports multiple model providers and inline code generation.
+pros:
+  - Best-in-class low-latency Tab autocomplete paired with multi-file Agent mode
+  - Familiar VS Code fork supports existing extensions, themes, and keybindings
+  - Flexible multi-model switching (Claude, GPT, Gemini) and MCP support
+cons:
+  - Closed-source VS Code fork occasionally lags upstream VS Code releases
+  - Subscription credit limits can feel tight on heavy agentic usage
+best_for: Developers who live in their IDE and want fast inline edits plus visual diff review
+avoid_when: You strictly require open-source software, JetBrains, or pure terminal workflows
 use_cases:
   - coding
 related:
   - claude-code
+  - cline
+  - continue-dev
+  - aider
+  - codex-cli
+last_verified: 2026-12

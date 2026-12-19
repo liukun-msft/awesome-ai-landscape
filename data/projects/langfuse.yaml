@@ -3,17 +3,41 @@ slug: langfuse
 repo: langfuse/langfuse
 website: https://langfuse.com
 category: infra
-tags: [observability, tracing, evaluation, open-source]
+subcategory: observability
+type: open-source
+language:
+  - TypeScript
+  - Python
+license: MIT
+pricing: freemium
+tags:
+  - observability
+  - tracing
+  - evaluation
+  - open-source
 difficulty: intermediate
 status: active
 review: |
   Open-source LLM observability platform for tracing, evaluation, and prompt management.
   Captures full execution traces of LLM applications with cost tracking.
   Best for debugging, monitoring, and iterating on LLM application quality.
+pros:
+  - Framework-agnostic open-source tracing, prompt versioning, cost tracking, and LLM-as-judge evals
+  - MIT-licensed core with easy self-hosting via Docker/Kubernetes and OpenTelemetry support
+  - Clean UI that makes debugging multi-step agent traces genuinely pleasant
+cons:
+  - Self-hosting v3 requires ClickHouse + Redis + Postgres stack for high volume
+  - Some advanced enterprise compliance features sit in paid plans
+best_for: Any team wanting production-grade open-source LLM observability, prompt management, and evals
+avoid_when: You want a pure lightweight local Python notebook tracer with zero extra DBs (see Arize Phoenix)
 use_cases:
   - observability
   - evaluation
   - debugging
 related:
   - langsmith
+  - arize-phoenix
+  - ragas
   - langchain
+  - langgraph
+last_verified: 2026-12

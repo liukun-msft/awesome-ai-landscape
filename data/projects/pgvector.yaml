@@ -1,0 +1,51 @@
+name: pgvector
+slug: pgvector
+repo: pgvector/pgvector
+website: https://github.com/pgvector/pgvector
+category: infra
+subcategory: vector-db
+type: open-source
+language:
+  - C
+  - SQL
+license: PostgreSQL License
+pricing: open-source
+tags:
+  - vector-database
+  - postgresql
+  - sql
+  - rag
+  - hnsw
+difficulty: beginner
+status: active
+review: >
+  Open-source PostgreSQL extension adding vector similarity search (HNSW, IVFFlat, binary/half-precision
+  vectors) right inside your primary database.
+
+  Eliminates dual-write sync bugs by keeping relational metadata, permissions, and embeddings in one ACID
+  transaction.
+
+  Should be the default vector store for most web and SaaS teams already running Postgres.
+pros:
+  - Zero new database infrastructure — works on RDS, Supabase, Neon, Cloud SQL, and self-hosted Postgres
+  - Exact SQL JOINs, row-level security (RLS), and ACID transactions with zero sync lag
+  - Supports halfvec, sparsevec, and HNSW indexing up to tens of millions of vectors
+cons:
+  - High-scale billion-vector workloads eventually outgrow single-node Postgres RAM
+  - Heavy vector index builds compete for CPU/RAM with transactional OLTP traffic unless tuned
+best_for: 90% of SaaS and enterprise RAG apps already running PostgreSQL
+avoid_when: >-
+  You operate a dedicated 100M+ vector search cluster requiring storage-compute separation (use Qdrant or
+  Milvus)
+use_cases:
+  - rag
+  - vector-search
+  - hybrid-search
+related:
+  - qdrant
+  - weaviate
+  - chromadb
+  - milvus
+  - pinecone
+  - llamaindex
+last_verified: 2026-12

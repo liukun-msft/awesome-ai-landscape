@@ -3,17 +3,41 @@ slug: semantic-kernel
 repo: microsoft/semantic-kernel
 website: https://learn.microsoft.com/en-us/semantic-kernel/
 category: framework
-tags: [microsoft, enterprise, csharp, python, orchestration]
+subcategory: orchestration
+type: open-source
+language:
+  - C#
+  - Python
+  - Java
+license: MIT
+pricing: open-source
+tags:
+  - microsoft
+  - enterprise
+  - csharp
+  - python
+  - orchestration
 difficulty: intermediate
 status: active
 review: |
   Microsoft's lightweight SDK for integrating LLMs into conventional applications.
   Supports C#, Python, and Java with enterprise-grade patterns.
   Best for .NET/enterprise teams integrating AI into existing applications.
+pros:
+  - Best-in-class first-party SDK for .NET / C# and Java enterprise teams
+  - Deep integration with Azure OpenAI, Entra ID security, and enterprise telemetry
+  - Clean plugin/function abstraction for calling existing business services
+cons:
+  - Python developer community is much smaller than LangChain or PydanticAI
+  - Enterprise-style abstractions can feel verbose for quick scripts
+best_for: .NET, Java, and Azure-centric enterprise teams embedding AI into existing services
+avoid_when: You are a startup building fast in pure Python or TypeScript
 use_cases:
   - enterprise
   - orchestration
   - tool-integration
 related:
-  - langchain
   - autogen
+  - langchain
+  - openai-api
+last_verified: 2026-12

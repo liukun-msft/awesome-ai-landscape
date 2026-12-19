@@ -1,0 +1,47 @@
+name: Milvus
+slug: milvus
+repo: milvus-io/milvus
+website: https://milvus.io
+category: infra
+subcategory: vector-db
+type: open-source
+language:
+  - Go
+  - C++
+license: Apache-2.0
+pricing: freemium
+tags:
+  - vector-database
+  - distributed
+  - kubernetes
+  - billion-scale
+  - rag
+difficulty: advanced
+status: active
+review: >
+  Cloud-native distributed vector database built for massive multi-million to billion-scale semantic search.
+
+  Offers Milvus Lite for local prototyping, Standalone for mid-scale, and disaggregated Kubernetes clusters
+  for enterprise scale.
+
+  Top open-source pick when vector volume outgrows single-node engines.
+pros:
+  - True storage-compute separation scales smoothly to billions of embeddings
+  - Rich indexing options (HNSW, DiskANN, GPU CAGRA) plus native sparse+dense hybrid search
+  - Milvus Lite embeds in Python notebooks using the same SDK as production clusters
+cons:
+  - Distributed Kubernetes mode has high operational complexity (etcd, MinIO/S3, Pulsar/Kafka)
+  - Overkill for typical <5M vector RAG applications
+best_for: Large-scale enterprise search engines and multimodal retrieval across 100M+ vectors
+avoid_when: You are a small team with modest data volume (choose pgvector or Qdrant instead)
+use_cases:
+  - vector-search
+  - enterprise-rag
+  - multimodal-search
+related:
+  - qdrant
+  - weaviate
+  - pgvector
+  - pinecone
+  - chromadb
+last_verified: 2026-12

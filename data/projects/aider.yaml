@@ -3,17 +3,40 @@ slug: aider
 repo: Aider-AI/aider
 website: https://aider.chat
 category: agent
-tags: [coding, cli, git, pair-programming, python]
+subcategory: coding
+type: open-source
+language:
+  - Python
+license: Apache-2.0
+pricing: open-source
+tags:
+  - coding
+  - cli
+  - git
+  - pair-programming
+  - python
 difficulty: beginner
 status: active
 review: |
   AI pair programming in the terminal that works directly with your git repo.
   Automatically creates well-formed commits and supports multiple LLM providers.
   Best for developers wanting AI-assisted coding with clean git integration.
+pros:
+  - Cleanest git workflow — automatically creates atomic, well-written commits you can diff/undo
+  - Repo-map indexing works smoothly with almost any cloud or local LLM via LiteLLM
+  - Battle-tested, lightweight, and transparent token usage
+cons:
+  - Less autonomous shell/browser exploration than full agentic tools like Claude Code
+  - Terminal text interface has a slight learning curve for IDE-first users
+best_for: Git-disciplined engineers wanting open-source BYOK pair programming with clean commit history
+avoid_when: You want full autonomous test-loop agents or visual IDE inline completions
 use_cases:
   - coding
   - pair-programming
 related:
   - claude-code
-  - cursor
   - codex-cli
+  - cline
+  - continue-dev
+  - litellm
+last_verified: 2026-12

@@ -1,31 +1,31 @@
 categories:
   - id: llm
     name: Large Language Models
-    description: Foundation models and model providers
+    description: Foundation models, open-weight releases, and hosted model APIs
     icon: brain
     subcategories:
       - id: proprietary
-        name: Proprietary Models
+        name: Proprietary Models & APIs
       - id: open-source
-        name: Open Source Models
-      - id: specialized
-        name: Specialized Models
+        name: Open-Weight Models
 
   - id: framework
     name: App Frameworks
-    description: Libraries for building LLM-powered applications
+    description: SDKs, agent orchestration libraries, and multi-provider gateways
     icon: blocks
     subcategories:
       - id: orchestration
-        name: Orchestration
+        name: Orchestration & RAG
       - id: agent
         name: Agent Frameworks
+      - id: gateway
+        name: Gateways & Routing
       - id: minimal
-        name: Minimal / Lightweight
+        name: Web SDKs & Core ML
 
   - id: agent
     name: AI Agents
-    description: Autonomous agent systems and platforms
+    description: Autonomous coding assistants, general agents, and visual workflow platforms
     icon: robot
     subcategories:
       - id: coding
@@ -33,40 +33,44 @@ categories:
       - id: general
         name: General Purpose
       - id: platform
-        name: Agent Platforms
+        name: Visual & Chat Platforms
 
   - id: mcp
     name: MCP Ecosystem
-    description: Model Context Protocol servers, clients, and tools
+    description: Model Context Protocol servers, SDKs, debuggers, and gateways
     icon: plug
     subcategories:
       - id: server
         name: MCP Servers
-      - id: client
-        name: MCP Clients
+      - id: sdk
+        name: MCP SDKs & Frameworks
       - id: toolkit
-        name: MCP Toolkits
+        name: Debuggers & Gateways
 
   - id: skill
     name: Skills & Plugins
-    description: Reusable capabilities for AI agents
+    description: Reusable agent capabilities — browser use, parsing, memory, sandboxes, and guardrails
     icon: puzzle
     subcategories:
       - id: tool-use
-        name: Tool Use
+        name: Browser & Web Extraction
       - id: retrieval
-        name: Retrieval
+        name: Document Prep & Memory
       - id: code-execution
-        name: Code Execution
+        name: Code Execution Sandboxes
+      - id: safety
+        name: Structured Output & Safety
 
   - id: infra
     name: Infrastructure
-    description: Deployment, observability, evaluation, and ops
+    description: Model serving, fine-tuning, vector databases, evaluation, and observability
     icon: server
     subcategories:
       - id: serving
-        name: Model Serving
+        name: Serving & Fine-Tuning
+      - id: vector-db
+        name: Vector Databases
       - id: eval
         name: Evaluation
       - id: observability
-        name: Observability
+        name: Observability & Tracing

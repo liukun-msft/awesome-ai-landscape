@@ -3,13 +3,33 @@ slug: haystack
 repo: deepset-ai/haystack
 website: https://haystack.deepset.ai
 category: framework
-tags: [rag, pipelines, python, search, production]
+subcategory: orchestration
+type: open-source
+language:
+  - Python
+license: Apache-2.0
+pricing: open-source
+tags:
+  - rag
+  - pipelines
+  - python
+  - search
+  - production
 difficulty: intermediate
 status: active
 review: |
   Production-ready framework for building LLM applications with composable pipelines.
   Particularly strong for RAG, semantic search, and document processing workflows.
   Best for teams building production search and question-answering systems.
+pros:
+  - Clean, explicit DAG pipeline architecture that is easy to test and serialize
+  - Strong traditional NLP + hybrid search (BM25 + dense + reranking) heritage
+  - Apache-2.0 license with stable, well-typed v2 component API
+cons:
+  - Smaller community and fewer tutorial templates than LangChain
+  - Python-only (no TypeScript SDK)
+best_for: Engineering teams building maintainable, production-grade search and RAG pipelines in Python
+avoid_when: You need a TypeScript stack or visual no-code workflow builder
 use_cases:
   - rag
   - search
@@ -17,3 +37,7 @@ use_cases:
 related:
   - llamaindex
   - langchain
+  - qdrant
+  - weaviate
+  - ragas
+last_verified: 2026-12

@@ -1,0 +1,41 @@
+name: MCP Inspector
+slug: mcp-inspector
+repo: modelcontextprotocol/inspector
+website: https://modelcontextprotocol.io/docs/tools/inspector
+category: mcp
+subcategory: toolkit
+type: open-source
+language:
+  - TypeScript
+license: MIT
+pricing: open-source
+tags:
+  - mcp
+  - debugger
+  - testing
+  - developer-tools
+difficulty: beginner
+status: active
+review: |
+  Official interactive web debugger for testing MCP servers — like Postman for Model Context Protocol.
+  Inspects tools, resources, prompts, JSON-RPC payloads, and Streamable HTTP / stdio transports locally.
+  Indispensable dev tool for anyone authoring or troubleshooting MCP integrations.
+pros:
+  - Zero-install launch via `npx @modelcontextprotocol/inspector`
+  - Interactive UI to invoke tools, inspect raw JSON-RPC traffic, and debug auth headers
+  - Supports stdio, SSE, and Streamable HTTP transports out of the box
+cons:
+  - Developer debugging tool only — not a production gateway or runtime
+  - Local web UI requires careful token handling if bound beyond localhost
+best_for: Testing, inspecting, and debugging any MCP server before connecting it to an LLM client
+avoid_when: You need automated headless CI testing (combine with SDK in-memory clients)
+use_cases:
+  - debugging
+  - testing
+  - mcp-development
+related:
+  - mcp-typescript-sdk
+  - mcp-python-sdk
+  - fastmcp
+  - mcp-servers
+last_verified: 2026-12

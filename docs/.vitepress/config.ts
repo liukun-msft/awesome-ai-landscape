@@ -1,20 +1,58 @@
 import { defineConfig } from "vitepress";
 
+const SITE_URL = "https://liukun-msft.github.io/awesome-ai-landscape";
+
 export default defineConfig({
   title: "Awesome AI Landscape",
-  description: "An interactive map of the AI ecosystem — models, frameworks, agents, MCP, and more",
+  description:
+    "Interactive AI ecosystem map, opinionated pros/cons reviews, side-by-side comparisons, and 3-step stack recommender for 70+ AI tools.",
   base: "/awesome-ai-landscape/",
   cleanUrls: true,
+  sitemap: {
+    hostname: SITE_URL,
+  },
 
   head: [
-    ["meta", { property: "og:title", content: "Awesome AI Landscape" }],
-    ["meta", { property: "og:description", content: "Navigate the AI ecosystem with curated reviews and interactive maps" }],
+    ["link", { rel: "icon", type: "image/svg+xml", href: "/awesome-ai-landscape/favicon.svg" }],
+    ["meta", { property: "og:type", content: "website" }],
+    ["meta", { property: "og:title", content: "Awesome AI Landscape — Interactive AI Decision Guide" }],
+    [
+      "meta",
+      {
+        property: "og:description",
+        content:
+          "70+ curated AI projects with pros/cons reviews, side-by-side comparisons, D3 ecosystem map, and a 3-step stack recommender.",
+      },
+    ],
+    ["meta", { property: "og:image", content: `${SITE_URL}/og-image.svg` }],
+    ["meta", { property: "og:url", content: `${SITE_URL}/` }],
+    ["meta", { name: "twitter:card", content: "summary_large_image" }],
+    ["meta", { name: "twitter:title", content: "Awesome AI Landscape" }],
+    [
+      "meta",
+      {
+        name: "twitter:description",
+        content: "Navigate 70+ AI models, frameworks, coding agents, MCP servers & infra with opinionated reviews.",
+      },
+    ],
+    ["meta", { name: "twitter:image", content: `${SITE_URL}/og-image.svg` }],
   ],
 
   themeConfig: {
+    logo: "/favicon.svg",
     nav: [
-      { text: "Home", link: "/" },
       { text: "Ecosystem Map", link: "/landscape/" },
+      { text: "Stack Recommender", link: "/recommender/" },
+      {
+        text: "Comparisons",
+        items: [
+          { text: "All Comparisons", link: "/comparisons/" },
+          { text: "AI Coding Agents", link: "/comparisons/coding-agents" },
+          { text: "Agent Frameworks", link: "/comparisons/agent-frameworks" },
+          { text: "Vector Databases for RAG", link: "/comparisons/vector-databases" },
+          { text: "LLM Serving Engines", link: "/comparisons/llm-serving" },
+        ],
+      },
       {
         text: "Categories",
         items: [
@@ -52,6 +90,18 @@ export default defineConfig({
           ],
         },
       ],
+      "/comparisons/": [
+        {
+          text: "Side-by-Side Comparisons",
+          items: [
+            { text: "Overview", link: "/comparisons/" },
+            { text: "AI Coding Agents", link: "/comparisons/coding-agents" },
+            { text: "Agent Frameworks", link: "/comparisons/agent-frameworks" },
+            { text: "Vector Databases for RAG", link: "/comparisons/vector-databases" },
+            { text: "LLM Serving Engines", link: "/comparisons/llm-serving" },
+          ],
+        },
+      ],
       "/paths/": [
         {
           text: "Learning Paths",
@@ -75,7 +125,7 @@ export default defineConfig({
     },
 
     footer: {
-      message: "Curated with care for the AI developer community",
+      message: "Released under the MIT License · Curated for AI developers",
     },
   },
 });

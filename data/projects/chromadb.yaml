@@ -3,16 +3,41 @@ slug: chromadb
 repo: chroma-core/chroma
 website: https://trychroma.com
 category: infra
-tags: [vector-database, embeddings, rag, python]
+subcategory: vector-db
+type: open-source
+language:
+  - Python
+  - Rust
+  - TypeScript
+license: Apache-2.0
+pricing: freemium
+tags:
+  - vector-database
+  - embeddings
+  - rag
+  - python
 difficulty: beginner
 status: active
 review: |
   Simple open-source vector database for AI applications.
   Best for local development and prototyping RAG systems.
   Minimal setup — pip install and go. Scales to production with server mode.
+pros:
+  - Fastest zero-config embedded setup (`pip install chromadb`) for notebooks and local RAG
+  - Clean developer-friendly API with Rust core rewrite improving speed
+  - First-class support in LangChain and LlamaIndex tutorials
+cons:
+  - Historically lagged Qdrant/Weaviate/Milvus on large-scale distributed clustering
+  - Less feature-rich hybrid sparse+dense search than Qdrant or Weaviate
+best_for: Local RAG prototyping, small-to-medium apps, and rapid developer onboarding
+avoid_when: You already run Postgres (use pgvector) or need massive distributed multi-tenant search
 use_cases:
   - rag
   - search
 related:
+  - pgvector
+  - qdrant
+  - weaviate
+  - pinecone
   - llamaindex
-  - langchain
+last_verified: 2026-12

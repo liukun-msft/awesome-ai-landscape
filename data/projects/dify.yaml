@@ -2,18 +2,42 @@ name: Dify
 slug: dify
 repo: langgenius/dify
 website: https://dify.ai
-category: framework
-tags: [low-code, workflow, rag, self-hosted, visual]
+category: agent
+subcategory: platform
+type: open-source
+language:
+  - Python
+  - TypeScript
+license: Dify Open Source License
+pricing: freemium
+tags:
+  - low-code
+  - workflow
+  - rag
+  - self-hosted
+  - visual
 difficulty: beginner
 status: active
 review: |
   Open-source platform for building LLM apps with a visual workflow editor.
   Combines prompt engineering, RAG, and agent capabilities in a web UI.
   Best for teams wanting a no-code/low-code approach to building AI applications.
+pros:
+  - All-in-one visual studio combining workflow canvas, RAG knowledge base, prompt IDE, and API publishing
+  - Polished production UI that non-engineers and PMs can iterate on safely
+  - Easy Docker Compose self-hosting with broad model and MCP plugin support
+cons:
+  - Custom license restricts white-label multi-tenant SaaS resale without commercial agreement
+  - Complex branching logic eventually becomes harder to version-control than code
+best_for: Product teams wanting a fast self-hosted visual platform for RAG apps and AI workflows
+avoid_when: You need git-native code review, unit testing, or pure MIT licensing for white-labeling
 use_cases:
   - chatbot
   - rag
   - workflow
 related:
-  - langchain
+  - n8n
   - flowise
+  - open-webui
+  - langchain
+last_verified: 2026-12

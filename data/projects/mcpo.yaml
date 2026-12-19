@@ -1,0 +1,46 @@
+name: mcpo (MCP-to-OpenAPI)
+slug: mcpo
+repo: open-webui/mcpo
+website: https://docs.openwebui.com/features/plugin/tools/openapi-servers/mcp
+category: mcp
+subcategory: toolkit
+type: open-source
+language:
+  - Python
+license: MIT
+pricing: open-source
+tags:
+  - mcp
+  - openapi
+  - proxy
+  - gateway
+  - open-webui
+difficulty: beginner
+status: active
+review: >
+  Lightweight proxy by the Open WebUI team that exposes any stdio MCP server as a standard OpenAPI REST
+  endpoint.
+
+  Instantly bridges MCP tools to clients, gateways, and enterprise systems that only speak standard
+  HTTP/OpenAPI.
+
+  Great glue tool when deploying shared MCP servers for teams.
+pros:
+  - Turns local stdio MCP servers into secure, documented Swagger/OpenAPI HTTP APIs in one command
+  - Seamless native integration with Open WebUI and any OpenAPI-capable agent
+  - Adds standard API-key auth and centralized hosting over local MCP tools
+cons:
+  - Adds an extra proxy hop compared to native Streamable HTTP MCP clients
+  - Advanced bidirectional MCP sampling/notifications do not map 1:1 to REST
+best_for: Exposing MCP tools over HTTP/OpenAPI to Open WebUI or legacy REST-only AI platforms
+avoid_when: Your client already speaks native MCP directly (like Claude Code or Cursor)
+use_cases:
+  - gateway
+  - tool-integration
+  - self-hosted
+related:
+  - open-webui
+  - mcp-servers
+  - mcp-inspector
+  - fastmcp
+last_verified: 2026-12

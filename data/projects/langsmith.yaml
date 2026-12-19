@@ -1,19 +1,43 @@
 name: LangSmith
 slug: langsmith
 repo: langchain-ai/langsmith-sdk
+repo_note: Stars reflect langchain-ai/langsmith-sdk (platform backend is proprietary)
 website: https://smith.langchain.com
 category: infra
-tags: [observability, tracing, evaluation, langchain]
+subcategory: observability
+type: commercial
+language:
+  - Python
+  - TypeScript
+license: Proprietary
+pricing: freemium
+tags:
+  - observability
+  - tracing
+  - evaluation
+  - langchain
 difficulty: intermediate
 status: active
 review: |
   LangChain's platform for debugging, testing, evaluating, and monitoring LLM applications.
   Deep integration with LangChain ecosystem with dataset management and annotation tools.
   Best for LangChain users who want seamless observability and evaluation.
+pros:
+  - Zero-friction one-env-var tracing for LangChain and LangGraph applications
+  - Polished dataset curation, prompt playground, and regression evaluation workflows
+  - Also supports OpenTelemetry and standalone OpenAI/Anthropic SDKs
+cons:
+  - Proprietary SaaS (self-hosting is enterprise-only)
+  - Can feel pricey compared to MIT open-source Langfuse for high-volume teams
+best_for: Teams built deeply on LangChain/LangGraph who want turnkey managed debugging and evals
+avoid_when: You want a free self-hosted open-source observability stack (pick Langfuse or Arize Phoenix)
 use_cases:
   - observability
   - evaluation
   - testing
 related:
   - langfuse
+  - arize-phoenix
   - langchain
+  - langgraph
+last_verified: 2026-12

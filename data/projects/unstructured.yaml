@@ -3,18 +3,40 @@ slug: unstructured
 repo: Unstructured-IO/unstructured
 website: https://unstructured.io
 category: skill
-tags: [document-parsing, pdf, etl, rag, data-prep]
+subcategory: retrieval
+type: open-source
+language:
+  - Python
+license: Apache-2.0
+pricing: freemium
+tags:
+  - document-parsing
+  - pdf
+  - etl
+  - rag
+  - data-prep
 difficulty: intermediate
 status: active
 review: |
   Library for extracting and preprocessing content from PDFs, HTML, images, and other documents.
   Handles messy real-world documents with OCR, table extraction, and chunking strategies.
   Best for RAG pipelines that need to ingest diverse document formats.
+pros:
+  - Handles 25+ messy enterprise formats (PDF, DOCX, PPTX, HTML, emails, scanned images)
+  - Layout-aware partitioning preserves titles, tables, and chunk boundaries for better RAG
+  - Integrates smoothly with LlamaIndex, LangChain, and Haystack
+cons:
+  - High-accuracy PDF/OCR models are CPU/GPU-heavy when self-hosted locally
+  - Complex layout edge cases often require tuning or their hosted API
+best_for: Enterprise RAG ingestion pipelines dealing with heterogeneous PDFs, Office docs, and tables
+avoid_when: Your corpus is already clean Markdown, JSON, or plain web pages
 use_cases:
   - document-processing
   - rag
   - etl
 related:
-  - llamaindex
-  - langchain
   - firecrawl
+  - llamaindex
+  - haystack
+  - langchain
+last_verified: 2026-12

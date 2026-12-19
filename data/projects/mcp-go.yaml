@@ -1,0 +1,45 @@
+name: mcp-go
+slug: mcp-go
+repo: mark3labs/mcp-go
+website: https://mcp-go.dev
+category: mcp
+subcategory: sdk
+type: open-source
+language:
+  - Go
+license: MIT
+pricing: open-source
+tags:
+  - mcp
+  - go
+  - sdk
+  - server
+  - binary
+difficulty: intermediate
+status: active
+review: >
+  The leading Go SDK for building fast, zero-dependency single-binary MCP servers and clients.
+
+  Powers major production servers (including GitHub MCP Server) where Node/Python runtime overhead is
+  undesirable.
+
+  Best choice for Go, DevOps, and cloud-native teams authoring MCP infrastructure.
+pros:
+  - Compiles to tiny, instant-start static binaries with no Python/Node runtime required
+  - Battle-tested in production across major cloud-native and GitHub MCP servers
+  - Idiomatic Go API covering tools, resources, prompts, stdio, and HTTP transports
+cons:
+  - Smaller AI-app ecosystem than Python/TypeScript SDKs
+  - Requires writing explicit Go schema definitions compared to Python type-hint magic
+best_for: Cloud-native, Kubernetes, and CLI teams distributing fast single-binary MCP servers
+avoid_when: Your team works primarily in Python or TypeScript
+use_cases:
+  - tool-integration
+  - mcp-server
+  - cli
+related:
+  - github-mcp-server
+  - mcp-typescript-sdk
+  - mcp-python-sdk
+  - fastmcp
+last_verified: 2026-12

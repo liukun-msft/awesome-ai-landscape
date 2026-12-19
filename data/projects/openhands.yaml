@@ -3,13 +3,33 @@ slug: openhands
 repo: All-Hands-AI/OpenHands
 website: https://all-hands.dev
 category: agent
-tags: [coding, autonomous, research, sandbox]
+subcategory: coding
+type: open-source
+language:
+  - Python
+  - TypeScript
+license: MIT
+pricing: freemium
+tags:
+  - coding
+  - autonomous
+  - research
+  - sandbox
 difficulty: intermediate
 status: active
 review: |
   Platform for autonomous AI software agents that can write, test, and debug code.
   Runs agents in sandboxed environments with full shell and browser access.
   Best for exploring autonomous coding agents and software development research.
+pros:
+  - Runs autonomous software engineers inside isolated Docker sandboxes with shell + browser
+  - Top open-source performer on SWE-bench for end-to-end GitHub issue resolution
+  - Model-agnostic via LiteLLM with both Web UI and headless CLI/CI modes
+cons:
+  - Docker sandbox runtime is heavier than lightweight CLI tools for quick edits
+  - High autonomy can rack up API costs on ambiguous tasks
+best_for: Automated background issue solving, CI bots, and coding-agent architecture research
+avoid_when: You just need a snappy interactive assistant for small day-to-day code edits
 use_cases:
   - coding
   - automation
@@ -17,3 +37,6 @@ use_cases:
 related:
   - swe-agent
   - claude-code
+  - cline
+  - e2b
+last_verified: 2026-12

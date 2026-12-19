@@ -3,18 +3,40 @@ slug: autogen
 repo: microsoft/autogen
 website: https://microsoft.github.io/autogen/
 category: framework
-tags: [multi-agent, microsoft, conversation, python]
+subcategory: agent
+type: open-source
+language:
+  - Python
+  - C#
+license: MIT
+pricing: open-source
+tags:
+  - multi-agent
+  - microsoft
+  - conversation
+  - python
 difficulty: intermediate
 status: active
 review: |
   Microsoft's multi-agent conversation framework for building complex LLM workflows.
   Enables agents to converse with each other, humans, and tools in flexible topologies.
   Best for research-oriented multi-agent systems and enterprise integration.
+pros:
+  - Actor-based v0.4 architecture supports scalable asynchronous multi-agent runtimes
+  - Strong code-execution feedback loops and AutoGen Studio visual prototyping
+  - Backed by Microsoft Research with enterprise .NET/Python support
+cons:
+  - Major rewrite from v0.2 to v0.4 caused migration friction and split docs
+  - Heavier setup than lightweight single-agent SDKs
+best_for: Research and enterprise multi-agent conversational systems with sandboxed code execution
+avoid_when: You want the simplest possible single-agent tool-calling loop
 use_cases:
   - multi-agent
   - automation
   - research
 related:
+  - langgraph
   - crewai
-  - langchain
   - semantic-kernel
+  - openai-agents-sdk
+last_verified: 2026-12

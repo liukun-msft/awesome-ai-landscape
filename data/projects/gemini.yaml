@@ -1,15 +1,38 @@
-name: Gemini
+name: Google Gemini
 slug: gemini
 repo: google-gemini/cookbook
+repo_note: Stars reflect google-gemini/cookbook (models are proprietary)
 website: https://deepmind.google/technologies/gemini/
 category: llm
-tags: [gemini, multimodal, google, long-context]
+subcategory: proprietary
+type: commercial
+language:
+  - API
+license: Proprietary
+pricing: freemium
+tags:
+  - gemini
+  - multimodal
+  - google
+  - long-context
 difficulty: beginner
 status: active
-review: |
-  Google DeepMind's multimodal model family with massive context windows (up to 1M tokens).
-  Gemini natively processes text, images, video, and audio.
-  Best for multimodal applications and integration with the Google ecosystem.
+review: >
+  Google DeepMind natively multimodal model family featuring million-token context windows across text, video,
+  audio, and code.
+
+  Highly competitive price-to-performance ratios on Flash tiers and deep GCP/Vertex integration.
+
+  Standout choice for long-context media ingestion and cost-efficient multimodal apps.
+pros:
+  - Massive native 1M+ token context window handles entire repos or videos
+  - Very competitive pricing with generous AI Studio free tier
+  - True native audio and video understanding without separate pipelines
+cons:
+  - API surface split between Google AI Studio and Vertex AI can confuse teams
+  - Proprietary hosted service with no self-hosting option
+best_for: Long-context document/video analysis, multimodal apps, and budget-conscious API workloads
+avoid_when: You require strict on-premise deployment or zero cloud data transfer
 use_cases:
   - multimodal
   - chatbot
@@ -17,3 +40,5 @@ use_cases:
 related:
   - gpt-4
   - claude
+  - deepseek
+last_verified: 2026-12

@@ -3,16 +3,41 @@ slug: mcp-servers
 repo: modelcontextprotocol/servers
 website: https://modelcontextprotocol.io
 category: mcp
-tags: [mcp, reference, filesystem, github, slack]
+subcategory: server
+type: open-source
+language:
+  - TypeScript
+  - Python
+license: MIT
+pricing: open-source
+tags:
+  - mcp
+  - reference
+  - filesystem
+  - github
+  - slack
 difficulty: beginner
 status: active
 review: |
   Official collection of reference MCP server implementations (filesystem, GitHub, Slack, etc.).
   Great starting point for understanding MCP patterns and building custom servers.
   Best for learning MCP by example and using battle-tested tool integrations.
+pros:
+  - Official reference servers (Filesystem, Git, Memory, Fetch, Sequential Thinking) by the MCP team
+  - Clean, idiomatic code examples to learn MCP tools, resources, and prompts
+  - Installable in seconds via `npx` or `uvx`
+cons:
+  - Focused on core reference implementations rather than SaaS-specific integrations
+  - Production deployments still need careful permission scoping on filesystem/git tools
+best_for: Learning official MCP patterns and adding foundational local tools to any MCP client
+avoid_when: You need enterprise OAuth SaaS connectors (check Composio or vendor-official MCP servers)
 use_cases:
   - tool-integration
   - reference
 related:
   - mcp-typescript-sdk
   - mcp-python-sdk
+  - github-mcp-server
+  - playwright-mcp
+  - context7
+last_verified: 2026-12

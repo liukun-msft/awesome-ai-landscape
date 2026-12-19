@@ -3,17 +3,43 @@ slug: langchain
 repo: langchain-ai/langchain
 website: https://langchain.com
 category: framework
-tags: [rag, agents, chains, python, typescript]
+subcategory: orchestration
+type: open-source
+language:
+  - Python
+  - TypeScript
+license: MIT
+pricing: open-source
+tags:
+  - rag
+  - agents
+  - chains
+  - python
+  - typescript
 difficulty: beginner
 status: active
 review: |
   The most popular LLM app framework with the largest ecosystem.
   Best for rapid prototyping and teams that want maximum community support.
   Trade-off: abstraction layers can make debugging harder.
+pros:
+  - Largest integration catalog (hundreds of loaders, vector stores, and model adapters)
+  - Mature Python and JavaScript/TypeScript parity
+  - Pairs cleanly with LangGraph for stateful agents and LangSmith for tracing
+cons:
+  - Deep abstraction layers obscure prompts and complicate debugging
+  - Frequent API churn historically led to outdated tutorials online
+best_for: Rapid prototyping when you need plug-and-play connectors across many data sources and tools
+avoid_when: You want minimal, transparent prompt control without heavy framework abstractions
 use_cases:
   - chatbot
   - rag
   - multi-agent
 related:
+  - langgraph
   - llamaindex
+  - pydantic-ai
   - crewai
+  - langsmith
+  - langfuse
+last_verified: 2026-12

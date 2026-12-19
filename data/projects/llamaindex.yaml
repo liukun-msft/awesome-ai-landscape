@@ -3,16 +3,41 @@ slug: llamaindex
 repo: run-llama/llama_index
 website: https://llamaindex.ai
 category: framework
-tags: [rag, indexing, python, retrieval]
+subcategory: orchestration
+type: open-source
+language:
+  - Python
+  - TypeScript
+license: MIT
+pricing: freemium
+tags:
+  - rag
+  - indexing
+  - python
+  - retrieval
 difficulty: beginner
 status: active
 review: |
   Purpose-built for RAG and data retrieval pipelines.
   Best for connecting LLMs to your own data sources.
   More focused than LangChain — does one thing very well.
+pros:
+  - Purpose-built advanced RAG primitives (hybrid retrieval, rerankers, hierarchical indices)
+  - LlamaHub offers rich enterprise data connectors and LlamaParse for complex PDFs
+  - Workflows API supports event-driven document agents
+cons:
+  - Can feel over-engineered for basic vector similarity search
+  - Best PDF parsing (LlamaParse) is a separate hosted freemium service
+best_for: Complex enterprise RAG pipelines over heterogeneous documents, tables, and knowledge bases
+avoid_when: You just need a lightweight chat wrapper or simple SQL/pgvector lookup
 use_cases:
   - rag
   - search
 related:
   - langchain
+  - haystack
+  - unstructured
+  - qdrant
   - chromadb
+  - ragas
+last_verified: 2026-12

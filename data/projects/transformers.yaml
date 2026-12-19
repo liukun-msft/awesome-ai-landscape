@@ -3,18 +3,41 @@ slug: transformers
 repo: huggingface/transformers
 website: https://huggingface.co/transformers
 category: framework
-tags: [models, python, huggingface, fine-tuning, nlp]
+subcategory: minimal
+type: open-source
+language:
+  - Python
+license: Apache-2.0
+pricing: open-source
+tags:
+  - models
+  - python
+  - huggingface
+  - fine-tuning
+  - nlp
 difficulty: intermediate
 status: active
 review: |
   The definitive library for working with pre-trained transformer models.
   Provides a unified API for thousands of models across NLP, vision, and audio tasks.
   Best for ML engineers who need direct model access for inference or fine-tuning.
+pros:
+  - Universal Python standard for loading, inspecting, and fine-tuning almost every open model
+  - Covers LLMs, vision, audio, embeddings, and multimodal architectures under one API
+  - Tight ecosystem integration with Datasets, PEFT, TRL, and Accelerate
+cons:
+  - Not optimized for high-concurrency production LLM serving (use vLLM or SGLang instead)
+  - Heavy dependency footprint for simple API-only apps
+best_for: ML engineers running custom training, LoRA fine-tuning, research, and multimodal pipelines
+avoid_when: You need a high-throughput production inference server or simple hosted API client
 use_cases:
   - fine-tuning
   - inference
   - research
 related:
+  - unsloth
   - llama
-  - tgi
+  - qwen
   - vllm
+  - tgi
+last_verified: 2026-12

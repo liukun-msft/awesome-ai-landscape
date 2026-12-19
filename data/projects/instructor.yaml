@@ -3,18 +3,41 @@ slug: instructor
 repo: jxnl/instructor
 website: https://python.useinstructor.com
 category: skill
-tags: [structured-output, pydantic, validation, python]
+subcategory: safety
+type: open-source
+language:
+  - Python
+  - TypeScript
+license: MIT
+pricing: open-source
+tags:
+  - structured-output
+  - pydantic
+  - validation
+  - python
 difficulty: beginner
 status: active
 review: |
   Simple library for getting structured (typed) outputs from LLMs via Pydantic models.
   Handles retries, validation, and streaming with a clean, Pythonic API.
   Best for developers who need reliable JSON/typed output from any LLM provider.
+pros:
+  - Zero-bloat wrapper turning any LLM call into validated Pydantic/Zod typed objects
+  - Automatic validation-error re-asking dramatically improves extraction reliability
+  - Works across OpenAI, Anthropic, Gemini, Ollama, and LiteLLM
+cons:
+  - Focused strictly on structured extraction — not a full multi-step agent orchestrator
+  - Retries increase latency and token usage if schemas are overly complex
+best_for: Reliable structured data extraction, classification, and typed LLM responses without heavy frameworks
+avoid_when: You already use PydanticAI or Vercel AI SDK native structured outputs
 use_cases:
   - structured-output
   - data-extraction
   - validation
 related:
+  - pydantic-ai
+  - guardrails
   - openai-api
   - anthropic-api
   - litellm
+last_verified: 2026-12

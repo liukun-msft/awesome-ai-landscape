@@ -1,0 +1,47 @@
+name: PydanticAI
+slug: pydantic-ai
+repo: pydantic/pydantic-ai
+website: https://ai.pydantic.dev
+category: framework
+subcategory: agent
+type: open-source
+language:
+  - Python
+license: MIT
+pricing: open-source
+tags:
+  - agents
+  - python
+  - pydantic
+  - type-safe
+  - mcp
+difficulty: beginner
+status: active
+review: >
+  Type-safe Python agent framework built by the Pydantic team — designed to bring the FastAPI developer
+  experience to GenAI.
+
+  Combines strict Pydantic output validation, clean dependency injection, model agnosticism, and native MCP &
+  OpenTelemetry support.
+
+  Top recommendation for Python engineers who want clean, testable agent code without framework magic.
+pros:
+  - Best-in-class Python static typing, IDE autocomplete, and dependency injection for unit testing
+  - Model-agnostic across OpenAI, Anthropic, Gemini, DeepSeek, Bedrock, and Ollama
+  - Native MCP client support and OpenTelemetry observability (works with Logfire & Langfuse)
+cons:
+  - Younger ecosystem with fewer pre-built RAG connectors than LlamaIndex or LangChain
+  - Python-only (TypeScript teams should look at Mastra or Vercel AI SDK)
+best_for: Python backend teams wanting clean, maintainable, strongly-typed production agents
+avoid_when: You need visual drag-and-drop workflows or a TypeScript/JavaScript stack
+use_cases:
+  - agents
+  - structured-output
+  - production-api
+related:
+  - instructor
+  - langgraph
+  - openai-agents-sdk
+  - fastmcp
+  - langfuse
+last_verified: 2026-12

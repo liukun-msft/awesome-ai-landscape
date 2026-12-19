@@ -3,17 +3,40 @@ slug: codex-cli
 repo: openai/codex
 website: https://github.com/openai/codex
 category: agent
-tags: [coding, cli, openai, terminal]
+subcategory: coding
+type: open-source
+language:
+  - Rust
+  - TypeScript
+license: Apache-2.0
+pricing: freemium
+tags:
+  - coding
+  - cli
+  - openai
+  - terminal
 difficulty: beginner
 status: active
 review: |
   OpenAI's open-source coding agent that runs in the terminal.
   Lightweight alternative to full IDE agents with multimodal support.
   Best for developers wanting a fast, terminal-based AI coding assistant.
+pros:
+  - Open-source Apache-2.0 terminal coding agent with OS-level command sandboxing
+  - Fast startup and tight integration with OpenAI reasoning models and ChatGPT plans
+  - Supports multimodal inputs (screenshots) and MCP tool servers
+cons:
+  - Primarily tuned around OpenAI models rather than arbitrary third-party LLMs
+  - Younger plugin/workflow ecosystem compared to Cursor or Claude Code
+best_for: Developers using OpenAI models who want a fast, auditable, sandboxed CLI coding agent
+avoid_when: You rely heavily on Claude/local models or want rich IDE inline Tab completions
 use_cases:
   - coding
   - automation
 related:
   - claude-code
-  - cursor
   - aider
+  - cursor
+  - cline
+  - openai-api
+last_verified: 2026-12

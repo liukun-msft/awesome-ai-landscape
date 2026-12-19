@@ -1,19 +1,44 @@
 name: Anthropic API
 slug: anthropic-api
 repo: anthropics/anthropic-sdk-python
+repo_note: Official Python SDK for Anthropic Claude API
 website: https://docs.anthropic.com
 category: llm
-tags: [claude, api, python, typescript, proprietary]
+subcategory: proprietary
+type: commercial
+language:
+  - Python
+  - TypeScript
+license: MIT
+pricing: paid
+tags:
+  - claude
+  - api
+  - python
+  - typescript
+  - proprietary
 difficulty: beginner
 status: active
 review: |
   Home of Claude models — strong at reasoning, coding, and long context.
   Best for complex tasks requiring careful instruction following.
   Excellent tool-use support and MCP integration.
+pros:
+  - First-class prompt caching slashes repeated system/context token costs
+  - Clean Messages API with native tool use, citations, and extended thinking
+  - Native Bedrock and Vertex AI client adapters included
+cons:
+  - Different request/response schema from OpenAI-compatible endpoints
+  - No native embeddings API (requires pairing with Voyage/OpenAI/local)
+best_for: Production Claude integrations leveraging prompt caching and native tool-use features
+avoid_when: You want one unified SDK across 10+ providers without adapters
 use_cases:
   - chatbot
   - agents
   - coding
 related:
+  - claude
   - openai-api
   - claude-code
+  - litellm
+last_verified: 2026-12

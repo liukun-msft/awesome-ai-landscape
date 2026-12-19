@@ -3,18 +3,43 @@ slug: vllm
 repo: vllm-project/vllm
 website: https://vllm.ai
 category: infra
-tags: [serving, inference, gpu, high-throughput]
+subcategory: serving
+type: open-source
+language:
+  - Python
+  - C++
+license: Apache-2.0
+pricing: open-source
+tags:
+  - serving
+  - inference
+  - gpu
+  - high-throughput
 difficulty: advanced
 status: active
 review: |
   High-throughput LLM inference engine with PagedAttention for efficient GPU memory management.
   The de facto standard for self-hosting open-weight models at scale.
   Best for teams deploying open models that need maximum throughput per GPU dollar.
+pros:
+  - Industry-standard PagedAttention + continuous batching delivers massive GPU throughput
+  - Day-zero support for nearly every major open-weight model and quantization format (FP8/AWQ/GPTQ)
+  - Drop-in OpenAI-compatible server with tensor/pipeline parallelism
+cons:
+  - Requires Linux + NVIDIA/AMD/TPU GPUs — not meant for macOS laptops
+  - Tuning memory utilization and batch parameters takes GPU ops experience
+best_for: Production self-hosting of open-weight LLMs with maximum tokens-per-dollar throughput
+avoid_when: You just want quick local laptop testing (use Ollama or llama.cpp)
 use_cases:
   - model-serving
   - inference
   - deployment
 related:
-  - ollama
-  - llama
+  - sglang
   - tgi
+  - ollama
+  - llamacpp
+  - llama
+  - deepseek
+  - qwen
+last_verified: 2026-12

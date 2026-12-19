@@ -3,13 +3,33 @@ slug: open-webui
 repo: open-webui/open-webui
 website: https://openwebui.com
 category: agent
-tags: [chat-ui, self-hosted, ollama, web-interface]
+subcategory: platform
+type: open-source
+language:
+  - Python
+  - TypeScript
+license: Open WebUI License
+pricing: open-source
+tags:
+  - chat-ui
+  - self-hosted
+  - ollama
+  - web-interface
 difficulty: beginner
 status: active
 review: |
   Feature-rich, self-hosted web UI for interacting with local and cloud LLMs.
   Supports Ollama and OpenAI-compatible APIs with RAG, multi-model chat, and user management.
   Best for teams wanting a polished ChatGPT-like interface for their own models.
+pros:
+  - Best self-hosted ChatGPT-like interface for Ollama, vLLM, and OpenAI-compatible APIs
+  - Built-in document RAG, web search, voice, image generation, RBAC, and MCP via mcpo
+  - One-container deployment for internal company AI portals
+cons:
+  - Feature-packed UI can feel heavy if you only want a minimal API client
+  - License includes branding requirements for large enterprise deployments
+best_for: Self-hosting a polished internal ChatGPT alternative backed by local or gateway models
+avoid_when: You are building an embedded custom product UI (use Vercel AI SDK instead)
 use_cases:
   - chatbot
   - self-hosted
@@ -17,3 +37,7 @@ use_cases:
 related:
   - ollama
   - litellm
+  - mcpo
+  - vllm
+  - dify
+last_verified: 2026-12

@@ -1,20 +1,46 @@
-name: DeepSeek
+name: DeepSeek (V3 / R1)
 slug: deepseek
 repo: deepseek-ai/DeepSeek-V3
 website: https://www.deepseek.com
 category: llm
-tags: [open-source, reasoning, coding, moe]
+subcategory: open-source
+type: open-weights
+language:
+  - Python
+license: MIT
+pricing: open-source
+tags:
+  - open-source
+  - reasoning
+  - coding
+  - moe
 difficulty: intermediate
 status: active
-review: |
-  Chinese AI lab producing surprisingly capable open-weight models at low training cost.
-  DeepSeek-V3 and DeepSeek-R1 demonstrate strong reasoning and coding performance.
-  Notable for training efficiency breakthroughs and fully open weights.
+review: >
+  Breakthrough open-weight MoE and reasoning model family (DeepSeek-V3 and DeepSeek-R1) rivaling top
+  proprietary models at a fraction of training and inference cost.
+
+  MIT-licensed weights plus distilled smaller variants make strong reasoning accessible locally and in
+  production.
+
+  Best open-weight pick for coding, math, and multi-step reasoning.
+pros:
+  - Permissive MIT license for commercial use and distillation
+  - Frontier-class coding and reasoning (R1 chain-of-thought) at ultra-low API cost
+  - Distilled variants run comfortably on consumer GPUs via Ollama/vLLM
+cons:
+  - Full 671B MoE weights require multi-GPU clusters to self-host
+  - Hosted API may not meet strict Western enterprise data-residency policies (self-host instead)
+best_for: High-value reasoning, coding, and math workloads with permissive open weights
+avoid_when: You need compact single-GPU native models without distillation or strict hosted-API compliance
 use_cases:
   - reasoning
   - coding
   - local-deployment
 related:
-  - llama
-  - mistral
   - qwen
+  - llama
+  - vllm
+  - sglang
+  - ollama
+last_verified: 2026-12

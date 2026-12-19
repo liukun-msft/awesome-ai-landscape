@@ -1,15 +1,35 @@
 name: OpenRouter
 slug: openrouter
 repo: OpenRouterTeam/openrouter-runner
+repo_note: Stars reflect OpenRouterTeam/openrouter-runner (gateway service is proprietary)
 website: https://openrouter.ai
 category: framework
-tags: [api-gateway, multi-model, routing, unified-api]
+subcategory: gateway
+type: commercial
+language:
+  - API
+license: Proprietary
+pricing: freemium
+tags:
+  - api-gateway
+  - multi-model
+  - routing
+  - unified-api
 difficulty: beginner
 status: active
 review: |
   Unified API gateway providing access to hundreds of models from multiple providers.
   Offers automatic fallbacks, price comparison, and usage analytics.
   Best for developers wanting to compare models or switch providers without code changes.
+pros:
+  - Instant access to 300+ proprietary and open-weight models with a single API key & billing
+  - Zero infrastructure to host — OpenAI-compatible endpoint works with Cline, Cursor, Aider
+  - Transparent provider uptime, latency, and pricing comparison
+cons:
+  - Adds a third-party network hop and small billing fee over direct provider keys
+  - Not suitable for organizations that disallow third-party prompt routing
+best_for: Indie developers and teams testing or routing across dozens of models with zero ops
+avoid_when: Compliance requires direct contracts with cloud providers or fully self-hosted proxies (use LiteLLM)
 use_cases:
   - gateway
   - multi-provider
@@ -17,3 +37,6 @@ use_cases:
 related:
   - litellm
   - openai-api
+  - anthropic-api
+  - cline
+last_verified: 2026-12

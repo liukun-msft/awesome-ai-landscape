@@ -1,17 +1,44 @@
 name: Claude Code
 slug: claude-code
 repo: anthropics/claude-code
+repo_note: Official CLI distribution & issue tracker (CLI binary is proprietary)
+website: https://claude.ai/code
 category: agent
-tags: [coding, cli, agent, anthropic]
+subcategory: coding
+type: commercial
+language:
+  - CLI
+  - TypeScript
+license: Proprietary
+pricing: paid
+tags:
+  - coding
+  - cli
+  - agent
+  - anthropic
 difficulty: beginner
 status: active
 review: |
   Anthropic's agentic coding tool — a CLI that understands your full codebase.
   Best for complex multi-file edits, refactoring, and codebase exploration.
   Tight integration with Claude models and MCP ecosystem.
+pros:
+  - Exceptional codebase comprehension, multi-file refactoring, and autonomous test/fix loops
+  - Native MCP server integration, hooks, skills, and subagent delegation
+  - Works inside any terminal, SSH session, or CI pipeline without switching IDEs
+cons:
+  - Tied to Anthropic Claude models (direct API, Pro/Max, Bedrock, or Vertex)
+  - Heavy autonomous sessions can consume significant tokens if unscoped
+best_for: Senior engineers tackling complex multi-file refactors, debugging, and terminal-native workflows
+avoid_when: You want an open-source BYOK tool or prefer visual inline IDE Tab completion
 use_cases:
   - coding
   - automation
 related:
-  - anthropic-api
   - cursor
+  - codex-cli
+  - cline
+  - aider
+  - claude
+  - mcp-servers
+last_verified: 2026-12

@@ -3,18 +3,40 @@ slug: ragas
 repo: explodinggradients/ragas
 website: https://ragas.io
 category: infra
-tags: [evaluation, rag, metrics, testing]
+subcategory: eval
+type: open-source
+language:
+  - Python
+license: Apache-2.0
+pricing: open-source
+tags:
+  - evaluation
+  - rag
+  - metrics
+  - testing
 difficulty: intermediate
 status: active
 review: |
   Framework for evaluating RAG pipeline quality with research-backed metrics.
   Measures faithfulness, answer relevancy, context precision, and context recall.
   Best for systematically measuring and improving RAG application quality.
+pros:
+  - Reference-free RAG metrics (faithfulness, context precision/recall, answer relevancy)
+  - Synthetic testset generation helps bootstrap evals when you lack labeled QA pairs
+  - Integrates cleanly with LlamaIndex, LangChain, Langfuse, and Arize Phoenix
+cons:
+  - LLM-as-a-judge evaluation consumes API tokens and can have variance across judge models
+  - Requires careful dataset curation to correlate strongly with domain-specific quality
+best_for: Systematically benchmarking RAG chunking, retrieval, and prompt changes in CI
+avoid_when: You need general tracing/monitoring infrastructure (pair Ragas with Langfuse or Phoenix)
 use_cases:
   - evaluation
   - rag
   - testing
 related:
   - langfuse
-  - langchain
+  - arize-phoenix
   - llamaindex
+  - haystack
+  - langchain
+last_verified: 2026-12

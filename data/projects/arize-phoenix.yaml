@@ -1,0 +1,49 @@
+name: Arize Phoenix
+slug: arize-phoenix
+repo: Arize-ai/phoenix
+website: https://phoenix.arize.com
+category: infra
+subcategory: observability
+type: open-source
+language:
+  - Python
+  - TypeScript
+license: Elastic-2.0
+pricing: freemium
+tags:
+  - observability
+  - tracing
+  - opentelemetry
+  - evaluation
+  - rag
+difficulty: beginner
+status: active
+review: >
+  Open-source AI observability and evaluation platform built natively on OpenTelemetry (OpenInference).
+
+  Starts locally with a single Python/Docker command for trace inspection, embedding drift visualization, and
+  LLM-as-judge evals.
+
+  Great lightweight alternative to Langfuse with strong OTel standards alignment.
+pros:
+  - >-
+    Pure OpenTelemetry foundation avoids vendor lock-in across LangChain, LlamaIndex, PydanticAI, and OpenAI
+    SDK
+  - One-command local startup (`pip install arize-phoenix`) with zero external DB setup for dev
+  - Includes prompt playground, dataset experiments, and hallucination/retrieval evaluators
+cons:
+  - Elastic-2.0 license is less permissive than Langfuse MIT core for hosted resale
+  - Team collaboration and enterprise RBAC require heavier deployment or Arize AX
+best_for: Developers wanting OpenTelemetry-native local & self-hosted LLM tracing and RAG evaluation
+avoid_when: You need an MIT-licensed full prompt-CMS platform with broad team analytics (see Langfuse)
+use_cases:
+  - observability
+  - evaluation
+  - debugging
+related:
+  - langfuse
+  - langsmith
+  - ragas
+  - pydantic-ai
+  - llamaindex
+last_verified: 2026-12

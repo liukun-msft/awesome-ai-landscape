@@ -3,13 +3,32 @@ slug: n8n
 repo: n8n-io/n8n
 website: https://n8n.io
 category: agent
-tags: [workflow, automation, low-code, integrations]
+subcategory: platform
+type: open-source
+language:
+  - TypeScript
+license: Sustainable Use License
+pricing: freemium
+tags:
+  - workflow
+  - automation
+  - low-code
+  - integrations
 difficulty: beginner
 status: active
 review: |
   Open-source workflow automation platform with 400+ integrations and AI capabilities.
   Visual node-based editor with built-in AI agent nodes for LLM-powered automations.
   Best for connecting AI models with existing business tools and workflow automation.
+pros:
+  - 400+ battle-tested SaaS/webhook/DB integrations combined with native AI Agent & MCP nodes
+  - Bridges deterministic business automation with LLM reasoning cleanly
+  - Self-hostable with strong execution logs and error retries
+cons:
+  - Fair-code license (not OSI open source) restricts offering n8n itself as a hosted service
+  - Less specialized for deep document RAG indexing than Dify or LlamaIndex
+best_for: Automating real business ops across Slack, CRM, email, databases, and AI agents
+avoid_when: You are building a custom customer-facing SaaS product backend in code
 use_cases:
   - automation
   - workflow
@@ -17,3 +36,6 @@ use_cases:
 related:
   - dify
   - flowise
+  - composio
+  - mcp-servers
+last_verified: 2026-12

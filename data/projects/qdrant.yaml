@@ -3,18 +3,40 @@ slug: qdrant
 repo: qdrant/qdrant
 website: https://qdrant.tech
 category: infra
-tags: [vector-database, rust, high-performance, filtering]
+subcategory: vector-db
+type: open-source
+language:
+  - Rust
+license: Apache-2.0
+pricing: freemium
+tags:
+  - vector-database
+  - rust
+  - high-performance
+  - filtering
 difficulty: intermediate
 status: active
 review: |
   High-performance vector database written in Rust with advanced filtering capabilities.
   Supports payload filtering during search, crucial for multi-tenant RAG applications.
   Best for performance-critical applications needing fast vector search with complex filters.
+pros:
+  - Blazing-fast Rust engine with binary/scalar quantization that slashes RAM costs
+  - Best-in-class filtered vector search (payload indexes) ideal for multi-tenant RAG
+  - Supports dense + sparse hybrid search and single-binary Docker deployment
+cons:
+  - Adds a dedicated database to operate alongside your relational DB
+  - No built-in embedding model hosting (bring your own embeddings)
+best_for: Production multi-tenant RAG and high-throughput semantic search with strict metadata filters
+avoid_when: Your dataset is small and fits comfortably inside existing PostgreSQL with pgvector
 use_cases:
   - vector-search
   - rag
   - filtering
 related:
-  - chromadb
   - weaviate
+  - pgvector
+  - milvus
   - pinecone
+  - chromadb
+last_verified: 2026-12

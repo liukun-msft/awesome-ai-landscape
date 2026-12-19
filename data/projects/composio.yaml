@@ -1,0 +1,47 @@
+name: Composio
+slug: composio
+repo: ComposioHQ/composio
+website: https://composio.dev
+category: mcp
+subcategory: toolkit
+type: open-source
+language:
+  - TypeScript
+  - Python
+license: MIT
+pricing: freemium
+tags:
+  - mcp
+  - tools
+  - oauth
+  - integrations
+  - agents
+difficulty: beginner
+status: active
+review: >
+  Managed tool & MCP integration layer giving AI agents authenticated access to 250+ SaaS apps (GitHub, Slack,
+  Linear, Gmail, Notion, Salesforce).
+
+  Solves the hardest part of production tool-use: per-user OAuth token refresh, scopes, and action triggers.
+
+  Best shortcut when your agent needs multi-tenant SaaS integrations without building OAuth flows yourself.
+pros:
+  - Handles multi-tenant OAuth/API-key auth across 250+ enterprise SaaS tools out of the box
+  - Plugs cleanly into MCP, OpenAI Agents SDK, LangGraph, CrewAI, and Vercel AI SDK
+  - Includes webhook triggers for event-driven autonomous agents
+cons:
+  - Managed auth layer creates cloud dependency (full self-hosting is limited)
+  - Can be overkill if your agent only talks to 1–2 internal APIs
+best_for: SaaS startups building multi-tenant agents that act across customers Slack, Gmail, CRM, and GitHub
+avoid_when: You only need a couple of private internal tools (build directly with FastMCP instead)
+use_cases:
+  - tool-integration
+  - automation
+  - saas-agents
+related:
+  - mcp-servers
+  - n8n
+  - langgraph
+  - openai-agents-sdk
+  - fastmcp
+last_verified: 2026-12

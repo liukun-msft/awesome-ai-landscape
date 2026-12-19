@@ -3,17 +3,40 @@ slug: autogpt
 repo: Significant-Gravitas/AutoGPT
 website: https://agpt.co
 category: agent
-tags: [autonomous, general-purpose, python, popular]
+subcategory: general
+type: open-source
+language:
+  - Python
+  - TypeScript
+license: Polyform Shield / MIT
+pricing: freemium
+tags:
+  - autonomous
+  - general-purpose
+  - python
+  - popular
 difficulty: intermediate
 status: active
 review: |
   The project that ignited the AI agent movement with autonomous goal-driven task execution.
   Now evolved into a platform for building, deploying, and managing AI agents.
   Historically significant — started the conversation about autonomous AI agents.
+pros:
+  - Evolved from viral experiment into a visual low-code platform for continuous agents
+  - Large community marketplace of pre-built agent blocks and triggers
+  - Iconic reference point in the history of autonomous agent loops
+cons:
+  - Heavier deployment footprint than modern code-first agent SDKs
+  - Mixed licensing (Polyform Shield on platform parts) vs pure MIT alternatives
+best_for: Non-technical builders exploring visual continuous agent automations
+avoid_when: You are a developer needing clean code-first agent control (use LangGraph or PydanticAI)
 use_cases:
   - automation
   - research
   - general-purpose
 related:
+  - n8n
+  - dify
   - crewai
-  - langchain
+  - flowise
+last_verified: 2026-12

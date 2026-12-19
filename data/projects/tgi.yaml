@@ -3,17 +3,40 @@ slug: tgi
 repo: huggingface/text-generation-inference
 website: https://huggingface.co/docs/text-generation-inference
 category: infra
-tags: [serving, inference, huggingface, rust]
+subcategory: serving
+type: open-source
+language:
+  - Rust
+  - Python
+license: Apache-2.0
+pricing: open-source
+tags:
+  - serving
+  - inference
+  - huggingface
+  - rust
 difficulty: advanced
 status: active
 review: |
   Hugging Face's production-ready inference server for LLMs.
   Optimized with continuous batching, tensor parallelism, and quantization support.
   Best for Hugging Face ecosystem users deploying models in production.
+pros:
+  - Rock-solid Rust HTTP router + native Hugging Face Hub model loading and safetensors
+  - Built-in FlashAttention, speculative decoding, and Prometheus metrics
+  - Supports alternative accelerators like AWS Inferentia and Intel Gaudi
+cons:
+  - Community momentum has shifted heavily toward vLLM and SGLang for frontier serving
+  - Slightly slower day-zero adoption for exotic new model architectures
+best_for: Teams standardized on Hugging Face Hub / Inference Endpoints or non-NVIDIA accelerators
+avoid_when: You want the broadest community optimizations and fastest prefix caching (pick vLLM or SGLang)
 use_cases:
   - model-serving
   - inference
   - deployment
 related:
   - vllm
+  - sglang
+  - transformers
   - ollama
+last_verified: 2026-12

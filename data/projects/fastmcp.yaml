@@ -1,0 +1,46 @@
+name: FastMCP
+slug: fastmcp
+repo: PrefectHQ/fastmcp
+website: https://gofastmcp.com
+category: mcp
+subcategory: sdk
+type: open-source
+language:
+  - Python
+license: Apache-2.0
+pricing: open-source
+tags:
+  - mcp
+  - python
+  - server
+  - framework
+  - oauth
+difficulty: beginner
+status: active
+review: >
+  The FastAPI of the Model Context Protocol — turn decorated Python functions into production MCP servers in
+  lines of code.
+
+  Adds server composition, OpenAPI-to-MCP conversion, OAuth proxies, and in-memory testing beyond the core
+  SDK.
+
+  Best Python starting point for building real-world MCP servers quickly.
+pros:
+  - Ultra-ergonomic decorator API (`@mcp.tool`) with automatic Pydantic schema generation
+  - Built-in server composition, proxying, OpenAPI auto-wrapping, and OAuth helpers
+  - In-memory client makes unit-testing MCP servers fast and deterministic
+cons:
+  - Python-only (use MCP TypeScript SDK or mcp-go for JS/Go)
+  - Fast release cadence means keeping an eye on v2 minor updates
+best_for: Python developers shipping production MCP servers with minimal boilerplate
+avoid_when: You need a zero-dependency TypeScript/Node.js `npx` server
+use_cases:
+  - tool-integration
+  - mcp-server
+  - api-wrapping
+related:
+  - mcp-python-sdk
+  - mcp-inspector
+  - mcp-servers
+  - pydantic-ai
+last_verified: 2026-12

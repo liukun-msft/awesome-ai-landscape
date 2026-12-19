@@ -1,15 +1,39 @@
-name: GPT-4 / GPT-4o
+name: OpenAI GPT (GPT-4o / o-series)
 slug: gpt-4
 repo: openai/openai-cookbook
+repo_note: Stars reflect openai/openai-cookbook (models are proprietary)
 website: https://platform.openai.com
 category: llm
-tags: [gpt, multimodal, reasoning, api]
+subcategory: proprietary
+type: commercial
+language:
+  - API
+license: Proprietary
+pricing: paid
+tags:
+  - gpt
+  - multimodal
+  - reasoning
+  - api
 difficulty: beginner
 status: active
-review: |
-  The most widely adopted commercial LLM family.
-  GPT-4o adds native vision, audio, and faster inference.
-  Best for general-purpose tasks with broad tool and API ecosystem support.
+review: >
+  The most widely adopted commercial LLM family spanning fast multimodal models (GPT-4o) and deep reasoning
+  models (o-series).
+
+  Unmatched third-party tooling compatibility, structured outputs, and realtime voice APIs.
+
+  Best default commercial baseline when ecosystem breadth matters most.
+pros:
+  - Broadest SDK, tool, and enterprise cloud (Azure) ecosystem
+  - Strong multimodal (vision/audio) and structured output reliability
+  - Reasoning o-series excels on math, coding, and planning
+cons:
+  - Proprietary weights with usage-based API costs
+  - Cannot self-host in air-gapped environments
+  - Rapid model deprecations require periodic prompt re-testing
+best_for: General-purpose commercial apps needing strong multimodal support and broad ecosystem compatibility
+avoid_when: You require full data sovereignty, open weights, or predictable fixed-cost GPU hosting
 use_cases:
   - chatbot
   - coding
@@ -18,3 +42,5 @@ related:
   - openai-api
   - claude
   - gemini
+  - deepseek
+last_verified: 2026-12

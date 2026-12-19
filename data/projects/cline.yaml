@@ -1,0 +1,48 @@
+name: Cline
+slug: cline
+repo: cline/cline
+website: https://cline.bot
+category: agent
+subcategory: coding
+type: open-source
+language:
+  - TypeScript
+license: Apache-2.0
+pricing: open-source
+tags:
+  - coding
+  - vscode
+  - open-source
+  - byok
+  - mcp
+difficulty: beginner
+status: active
+review: >
+  Leading 100% open-source autonomous coding agent inside VS Code with Plan/Act modes, shell execution,
+  browser testing, and deep MCP support.
+
+  Works with any API key (Anthropic, OpenAI, OpenRouter, Bedrock, Vertex, local Ollama) with transparent
+  per-request cost tracking.
+
+  Best open-source BYOK alternative to proprietary AI IDEs.
+pros:
+  - Apache-2.0 open source — runs inside vanilla VS Code without forking your editor
+  - Bring-your-own-key works across OpenRouter, AWS Bedrock, Vertex AI, and local Ollama
+  - Explicit human-in-the-loop approval for every file edit and terminal command plus rich MCP marketplace
+cons:
+  - Does not include ultra-fast ghost-text Tab autocomplete like Cursor
+  - Large agentic context windows can incur high direct API costs without prompt caching
+best_for: Developers and enterprises wanting an open-source, auditable, model-agnostic coding agent in VS Code
+avoid_when: You primarily want fast inline Tab autocomplete or a pure terminal CLI
+use_cases:
+  - coding
+  - ide-integration
+  - automation
+related:
+  - cursor
+  - claude-code
+  - aider
+  - continue-dev
+  - openrouter
+  - context7
+last_verified: 2026-12

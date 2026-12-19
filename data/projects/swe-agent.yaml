@@ -3,13 +3,32 @@ slug: swe-agent
 repo: princeton-nlp/SWE-agent
 website: https://swe-agent.com
 category: agent
-tags: [coding, github-issues, research, autonomous]
+subcategory: coding
+type: open-source
+language:
+  - Python
+license: MIT
+pricing: open-source
+tags:
+  - coding
+  - github-issues
+  - research
+  - autonomous
 difficulty: advanced
 status: active
 review: |
   Research agent that autonomously resolves GitHub issues by navigating codebases.
   Achieves strong results on the SWE-bench benchmark for real-world bug fixing.
   Best for understanding autonomous coding agent research and evaluation.
+pros:
+  - Pioneered Agent-Computer Interface (ACI) design for navigating large repos reliably
+  - Built by Princeton NLP alongside SWE-bench for reproducible benchmarking
+  - Clean, hackable Python codebase ideal for studying coding-agent internals
+cons:
+  - Research-oriented CLI rather than a polished daily developer IDE product
+  - Requires Docker setup and careful cost guardrails
+best_for: AI researchers and engineers building or benchmarking autonomous bug-fixing agents
+avoid_when: You want an everyday interactive coding copilot (pick Cursor, Claude Code, or Cline)
 use_cases:
   - coding
   - bug-fixing
@@ -17,3 +36,5 @@ use_cases:
 related:
   - openhands
   - claude-code
+  - e2b
+last_verified: 2026-12

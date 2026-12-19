@@ -1,0 +1,298 @@
+comparisons:
+  - id: coding-agents
+    title: "AI Coding Agents Compared"
+    subtitle: "Claude Code vs Cursor vs Codex CLI vs Cline vs Aider vs OpenHands"
+    summary: >
+      AI coding tools have split into two clear paradigms: IDE-native editors optimized for high-speed interactive flow,
+      and terminal/autonomous agents built for multi-file refactors, shell execution, and background issue resolution.
+      Use this matrix to choose the right tool for your daily workflow.
+    updated: "2026-12"
+    projects:
+      - slug: claude-code
+        interface: "CLI / Terminal"
+        model_support: "Claude (Anthropic / Bedrock / Vertex)"
+        autonomy: "High — multi-file edits, shell, MCP, subagents"
+        open_source: "No (Commercial CLI)"
+        pricing_model: "Subscription / API usage"
+        ideal_for: "Complex repo-wide refactors, debugging, and terminal-first engineers"
+      - slug: cursor
+        interface: "VS Code Fork IDE"
+        model_support: "Multi-provider (Claude, GPT, Gemini, custom)"
+        autonomy: "Medium–High — Tab autocomplete + Composer/Agent"
+        open_source: "No (Proprietary)"
+        pricing_model: "Freemium ($20+/mo)"
+        ideal_for: "Developers wanting tight visual diffs, Tab completion, and IDE flow"
+      - slug: codex-cli
+        interface: "CLI / Terminal"
+        model_support: "OpenAI (GPT / o-series) & OpenAI-compatible"
+        autonomy: "High — sandboxed shell + repo editing"
+        open_source: "Yes (Apache-2.0)"
+        pricing_model: "Open-source + API/ChatGPT plan"
+        ideal_for: "OpenAI-centric teams wanting a fast, auditable terminal agent"
+      - slug: cline
+        interface: "VS Code Extension"
+        model_support: "Any provider (BYOK, local Ollama, Bedrock, OpenRouter)"
+        autonomy: "High — explicit human-in-the-loop approval per action"
+        open_source: "Yes (Apache-2.0)"
+        pricing_model: "Free extension + BYOK"
+        ideal_for: "Teams needing open-source transparency, MCP support, and BYOK in VS Code"
+      - slug: aider
+        interface: "CLI / Terminal"
+        model_support: "Any provider via LiteLLM (Cloud + Local)"
+        autonomy: "Medium — pair programming with clean git commits"
+        open_source: "Yes (Apache-2.0)"
+        pricing_model: "Free + BYOK"
+        ideal_for: "Git-disciplined engineers who want predictable diffs and auto-commits"
+      - slug: openhands
+        interface: "Web UI + Headless Docker Agent"
+        model_support: "Any provider via LiteLLM"
+        autonomy: "Very High — isolated container shell + browser"
+        open_source: "Yes (MIT)"
+        pricing_model: "Self-hosted free / Cloud"
+        ideal_for: "Autonomous background issue resolution and CI/SWE-bench automation"
+    columns:
+      - key: interface
+        label: "Interface"
+      - key: model_support
+        label: "Model Support"
+      - key: autonomy
+        label: "Autonomy Level"
+      - key: open_source
+        label: "Open Source"
+      - key: pricing_model
+        label: "Pricing"
+      - key: ideal_for
+        label: "Best Pick If..."
+    verdicts:
+      - scenario: "Best all-around daily IDE experience"
+        pick: cursor
+        reason: "Fastest inline Tab completions plus multi-file Agent mode without leaving a familiar VS Code UI."
+      - scenario: "Best for deep codebase refactoring & terminal workflows"
+        pick: claude-code
+        reason: "Unmatched multi-file reasoning, native MCP tooling, and seamless shell/test iteration."
+      - scenario: "Best 100% open-source BYOK inside VS Code"
+        pick: cline
+        reason: "Zero vendor lock-in, works with Ollama/OpenRouter/Bedrock, and shows exact token costs."
+      - scenario: "Best lightweight git pair programmer"
+        pick: aider
+        reason: "Minimal overhead, clean atomic git commits, and works cleanly across almost any LLM."
+
+  - id: agent-frameworks
+    title: "AI Agent Frameworks Compared"
+    subtitle: "LangGraph vs PydanticAI vs CrewAI vs AutoGen vs OpenAI Agents SDK vs Mastra"
+    summary: >
+      Choosing an agent framework is mostly about deciding how much control flow you want to own explicitly versus
+      delegating to role-based abstractions. Over-abstracted frameworks feel fast on day one and painful on day thirty.
+    updated: "2026-12"
+    projects:
+      - slug: langgraph
+        interface: "Python / TypeScript"
+        abstraction: "Explicit state-machine graph"
+        strength: "Persistence, checkpointing, human-in-the-loop, streaming"
+        ecosystem: "Huge (LangChain + LangSmith)"
+        learning_curve: "Medium–High"
+        ideal_for: "Production agents needing deterministic control flow and durable state"
+      - slug: pydantic-ai
+        interface: "Python"
+        abstraction: "Typed dependency injection + Pydantic schemas"
+        strength: "IDE autocomplete, strict output validation, minimal magic"
+        ecosystem: "Growing fast (Pydantic / Logfire / OpenTelemetry)"
+        learning_curve: "Low"
+        ideal_for: "Python backend teams that value clean types and zero framework bloat"
+      - slug: mastra
+        interface: "TypeScript"
+        abstraction: "All-in-one TS agents, workflows, RAG & evals"
+        strength: "First-class JS/TS DX, built-in local playground & memory"
+        ecosystem: "Modern JS/TS & Vercel AI SDK compatible"
+        learning_curve: "Low"
+        ideal_for: "Full-stack TypeScript teams building production AI backends"
+      - slug: crewai
+        interface: "Python"
+        abstraction: "Role-based multi-agent crews & Flows"
+        strength: "Fastest path to multi-agent prototypes with clear mental model"
+        ecosystem: "Large community + enterprise suite"
+        learning_curve: "Low"
+        ideal_for: "Rapid multi-agent prototyping and content/research pipelines"
+      - slug: openai-agents-sdk
+        interface: "Python"
+        abstraction: "Lightweight Agents + Handoffs + Guardrails"
+        strength: "Minimal primitives, built-in tracing, zero heavy boilerplate"
+        ecosystem: "OpenAI-first (supports LiteLLM adapters)"
+        learning_curve: "Low"
+        ideal_for: "Teams standardizing on OpenAI models who want simple handoff loops"
+      - slug: autogen
+        interface: "Python / .NET"
+        abstraction: "Event-driven multi-agent conversation runtime"
+        strength: "Complex multi-agent negotiation, code execution, enterprise research"
+        ecosystem: "Microsoft Research / Azure"
+        learning_curve: "Medium–High"
+        ideal_for: "Research groups and Microsoft-stack teams building asynchronous multi-agent apps"
+    columns:
+      - key: interface
+        label: "Language"
+      - key: abstraction
+        label: "Core Paradigm"
+      - key: strength
+        label: "Standout Strength"
+      - key: learning_curve
+        label: "Learning Curve"
+      - key: ideal_for
+        label: "Best Pick If..."
+    verdicts:
+      - scenario: "Best for strict production control & long-running workflows"
+        pick: langgraph
+        reason: "Explicit graph edges, durable checkpoints, and time-travel debugging prevent runaway loops."
+      - scenario: "Best Python developer experience (least magic)"
+        pick: pydantic-ai
+        reason: "Feels like FastAPI for agents — type-safe, testable, and model-agnostic."
+      - scenario: "Best TypeScript-native agent framework"
+        pick: mastra
+        reason: "Purpose-built for TS engineers with workflows, memory, MCP, and evals out of the box."
+      - scenario: "Fastest multi-agent prototype"
+        pick: crewai
+        reason: "Intuitive role/task/crew model lets small teams ship multi-agent demos in an afternoon."
+
+  - id: vector-databases
+    title: "Vector Databases for RAG Compared"
+    subtitle: "pgvector vs Qdrant vs Weaviate vs ChromaDB vs Milvus vs Pinecone"
+    summary: >
+      Most teams reach for a dedicated vector database too early. Start by asking whether you already run PostgreSQL,
+      how strict your metadata filtering needs are, and whether you want zero-ops cloud or self-hosted control.
+    updated: "2026-12"
+    projects:
+      - slug: pgvector
+        core_lang: "C (PostgreSQL extension)"
+        deployment: "Inside your existing Postgres"
+        hybrid_search: "Yes (SQL + full-text + HNSW/IVFFlat)"
+        scale_sweet_spot: "Up to ~10M–50M vectors"
+        ops_overhead: "Very Low (if already on Postgres)"
+        ideal_for: "90% of SaaS apps that want ACID joins with relational data and zero new infra"
+      - slug: qdrant
+        core_lang: "Rust"
+        deployment: "Self-hosted Docker/K8s or Qdrant Cloud"
+        hybrid_search: "Yes (dense + sparse BM25/SPLADE)"
+        scale_sweet_spot: "Millions to 100M+ vectors"
+        ops_overhead: "Low–Medium"
+        ideal_for: "High-throughput multi-tenant RAG needing fast payload filtering"
+      - slug: weaviate
+        core_lang: "Go"
+        deployment: "Self-hosted or Weaviate Cloud"
+        hybrid_search: "Yes (native BM25 + vector fusion)"
+        scale_sweet_spot: "Millions to 100M+ vectors"
+        ops_overhead: "Medium"
+        ideal_for: "Teams wanting built-in vectorizers, hybrid search, and multi-modal modules"
+      - slug: chromadb
+        core_lang: "Python / Rust core"
+        deployment: "Embedded local, server, or Cloud"
+        hybrid_search: "Basic (metadata + full-text)"
+        scale_sweet_spot: "Prototypes to low-millions"
+        ops_overhead: "Minimal"
+        ideal_for: "Local RAG prototyping, notebooks, and quick developer onboarding"
+      - slug: milvus
+        core_lang: "Go / C++"
+        deployment: "Lite / Standalone / Distributed K8s / Zilliz"
+        hybrid_search: "Yes (dense + sparse + multi-vector)"
+        scale_sweet_spot: "100M to billions of vectors"
+        ops_overhead: "High (distributed mode)"
+        ideal_for: "Enterprise-scale search engines handling hundreds of millions of embeddings"
+      - slug: pinecone
+        core_lang: "Proprietary Serverless"
+        deployment: "Fully managed cloud only"
+        hybrid_search: "Yes (dense + sparse)"
+        scale_sweet_spot: "Any scale (serverless)"
+        ops_overhead: "Zero"
+        ideal_for: "Teams willing to pay for zero-ops managed scaling and enterprise SLAs"
+    columns:
+      - key: core_lang
+        label: "Engine"
+      - key: deployment
+        label: "Deployment"
+      - key: hybrid_search
+        label: "Hybrid Search"
+      - key: scale_sweet_spot
+        label: "Scale Sweet Spot"
+      - key: ops_overhead
+        label: "Ops Overhead"
+      - key: ideal_for
+        label: "Best Pick If..."
+    verdicts:
+      - scenario: "Default choice for most web/SaaS teams"
+        pick: pgvector
+        reason: "Eliminates data-sync bugs between your app DB and embeddings — transactional consistency for free."
+      - scenario: "Best dedicated open-source engine for production RAG"
+        pick: qdrant
+        reason: "Rust speed, low RAM footprint with quantization, and best-in-class filtered search."
+      - scenario: "Best for billion-scale enterprise search"
+        pick: milvus
+        reason: "True storage-compute separation designed for massive horizontal scale."
+      - scenario: "Best zero-ops managed cloud"
+        pick: pinecone
+        reason: "Serverless scaling with minimal operational burden when budget allows."
+
+  - id: llm-serving
+    title: "Local & Production LLM Serving Compared"
+    subtitle: "Ollama vs llama.cpp vs vLLM vs SGLang vs TGI"
+    summary: >
+      Serving open-weight LLMs splits cleanly between single-user local runtimes (CPU / Apple Silicon / consumer GPU)
+      and high-concurrency production engines (multi-GPU clusters, continuous batching, prefix caching).
+    updated: "2026-12"
+    projects:
+      - slug: ollama
+        target_env: "Local laptop / workstation / small server"
+        hardware: "Apple Silicon, CPU, consumer NVIDIA/AMD"
+        throughput: "Low–Medium (single/few concurrent users)"
+        key_tech: "llama.cpp wrapper + Docker-like model registry"
+        setup_effort: "1 minute"
+        ideal_for: "Fastest local development, privacy-first personal setups, and demos"
+      - slug: llamacpp
+        target_env: "Edge, desktop, embedded & hybrid CPU/GPU"
+        hardware: "CPU, Metal, CUDA, Vulkan, ROCm"
+        throughput: "Low–Medium (ultra-low latency single stream)"
+        key_tech: "GGUF quantization + pure C/C++ zero-dependency runtime"
+        setup_effort: "Medium"
+        ideal_for: "Maximum hardware portability, custom quantization, and native app embedding"
+      - slug: vllm
+        target_env: "Production multi-user GPU clusters"
+        hardware: "NVIDIA / AMD / TPU data-center GPUs"
+        throughput: "Very High (high concurrency)"
+        key_tech: "PagedAttention + continuous batching + OpenAI API"
+        setup_effort: "Medium"
+        ideal_for: "Default production standard for self-hosting open models at scale"
+      - slug: sglang
+        target_env: "Production agentic & structured workloads"
+        hardware: "NVIDIA / AMD data-center GPUs"
+        throughput: "Very High (often beats vLLM on shared prefixes)"
+        key_tech: "RadixAttention prefix caching + compressed FSM JSON"
+        setup_effort: "Medium–High"
+        ideal_for: "Multi-turn agents, RAG with long shared prompts, and fast structured JSON"
+      - slug: tgi
+        target_env: "Hugging Face Hub production deployments"
+        hardware: "NVIDIA / AMD / AWS Inferentia / Gaudi"
+        throughput: "High"
+        key_tech: "Rust router + FlashAttention + HF Hub native"
+        setup_effort: "Medium"
+        ideal_for: "Teams heavily standardized on Hugging Face Inference Endpoints"
+    columns:
+      - key: target_env
+        label: "Target Environment"
+      - key: hardware
+        label: "Hardware"
+      - key: throughput
+        label: "Concurrency / Throughput"
+      - key: key_tech
+        label: "Key Innovation"
+      - key: ideal_for
+        label: "Best Pick If..."
+    verdicts:
+      - scenario: "Best for local developer experience"
+        pick: ollama
+        reason: "One command (`ollama run`) gets any major open model running with an OpenAI-compatible endpoint."
+      - scenario: "Safest default for production GPU serving"
+        pick: vllm
+        reason: "Broadest model day-0 support, mature Kubernetes ecosystem, and rock-solid throughput."
+      - scenario: "Best for agentic loops & heavy prompt reuse"
+        pick: sglang
+        reason: "RadixAttention KV-cache reuse dramatically slashes TTFT on multi-turn and RAG workloads."
+      - scenario: "Best for edge devices & C++ embedding"
+        pick: llamacpp
+        reason: "Runs anywhere from a Raspberry Pi to Apple Silicon with battle-tested GGUF quantization."

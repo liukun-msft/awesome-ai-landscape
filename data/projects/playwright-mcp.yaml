@@ -1,0 +1,47 @@
+name: Playwright MCP
+slug: playwright-mcp
+repo: microsoft/playwright-mcp
+website: https://github.com/microsoft/playwright-mcp
+category: mcp
+subcategory: server
+type: open-source
+language:
+  - TypeScript
+license: Apache-2.0
+pricing: open-source
+tags:
+  - mcp
+  - browser
+  - playwright
+  - microsoft
+  - testing
+difficulty: beginner
+status: active
+review: >
+  Microsoft official MCP server enabling AI agents to drive real browsers via Playwright accessibility
+  snapshots.
+
+  Relies on structured DOM accessibility trees instead of fragile pixel screenshots, making it fast and
+  deterministic.
+
+  Must-have MCP server for visual UI verification, web debugging, and E2E testing.
+pros:
+  - Accessibility-tree snapshots are far faster and cheaper than vision-only browser loops
+  - Maintained by the Microsoft Playwright team with full Chromium/Firefox/WebKit support
+  - Drops straight into Claude Code, Cursor, Cline, and any MCP-compatible agent
+cons:
+  - Not designed for evading aggressive anti-bot scraping defenses (use Firecrawl for scraping)
+  - Complex canvas/WebGL UIs still occasionally require screenshot fallback
+best_for: Giving coding agents and QA assistants fast, reliable browser control and live UI verification
+avoid_when: You need high-volume headless web scraping across anti-bot protected sites
+use_cases:
+  - web-automation
+  - ui-testing
+  - agent-tool
+related:
+  - browser-use
+  - claude-code
+  - cursor
+  - cline
+  - mcp-servers
+last_verified: 2026-12

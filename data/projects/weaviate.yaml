@@ -3,18 +3,40 @@ slug: weaviate
 repo: weaviate/weaviate
 website: https://weaviate.io
 category: infra
-tags: [vector-database, search, graphql, go]
+subcategory: vector-db
+type: open-source
+language:
+  - Go
+license: BSD-3-Clause
+pricing: freemium
+tags:
+  - vector-database
+  - search
+  - graphql
+  - go
 difficulty: intermediate
 status: active
 review: |
   Open-source vector database with built-in vectorization and hybrid search.
   Supports keyword, vector, and hybrid search with GraphQL and REST APIs.
   Best for production RAG applications that need scalable, feature-rich vector search.
+pros:
+  - Native BM25 + vector hybrid search fusion out of the box
+  - Rich module ecosystem for automatic vectorization and multimodal search
+  - Mature Go engine with multi-tenancy and managed Cloud option
+cons:
+  - Higher memory footprint and steeper schema/GraphQL setup than Chroma or pgvector
+  - Operational tuning on large clusters requires dedicated attention
+best_for: Production knowledge bases needing built-in hybrid search and auto-vectorization modules
+avoid_when: You prefer minimal embedded setup or SQL-native joins with relational tables
 use_cases:
   - vector-search
   - rag
   - knowledge-base
 related:
-  - chromadb
-  - pinecone
   - qdrant
+  - pgvector
+  - milvus
+  - pinecone
+  - chromadb
+last_verified: 2026-12

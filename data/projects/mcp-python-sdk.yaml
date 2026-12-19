@@ -3,16 +3,39 @@ slug: mcp-python-sdk
 repo: modelcontextprotocol/python-sdk
 website: https://modelcontextprotocol.io
 category: mcp
-tags: [mcp, sdk, python, protocol]
+subcategory: sdk
+type: open-source
+language:
+  - Python
+license: MIT
+pricing: open-source
+tags:
+  - mcp
+  - sdk
+  - python
+  - protocol
 difficulty: intermediate
 status: active
 review: |
   Official Python SDK for building MCP servers and clients.
   Mirror of the TypeScript SDK with Pythonic API patterns.
   Best for Python developers building MCP tool integrations for AI agents.
+pros:
+  - Official Python SDK maintained by the MCP team (includes bundled FastMCP ergonomic API)
+  - Seamless integration with Python data science, Pydantic, and async ecosystems
+  - Supports both server creation and client connections for Python agents
+cons:
+  - Standalone FastMCP v2 often ships higher-level auth/proxy/composition features faster
+  - Asyncio lifecycle nuances can trip up beginners
+best_for: Python developers wanting the official, minimal-dependency MCP client and server SDK
+avoid_when: You want advanced server composition, OAuth proxies, and testing utilities (see FastMCP)
 use_cases:
   - tool-integration
   - agent-extension
 related:
+  - fastmcp
   - mcp-typescript-sdk
-  - claude-code
+  - mcp-servers
+  - mcp-inspector
+  - pydantic-ai
+last_verified: 2026-12

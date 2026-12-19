@@ -3,18 +3,41 @@ slug: litellm
 repo: BerriAI/litellm
 website: https://litellm.ai
 category: framework
-tags: [proxy, gateway, openai-compatible, python, routing]
+subcategory: gateway
+type: open-source
+language:
+  - Python
+license: MIT
+pricing: freemium
+tags:
+  - proxy
+  - gateway
+  - openai-compatible
+  - python
+  - routing
 difficulty: beginner
 status: active
 review: |
   Universal API proxy that provides a unified OpenAI-compatible interface to 100+ LLM providers.
   Simplifies multi-provider management with load balancing, fallbacks, and spend tracking.
   Best for teams using multiple LLM providers that want a single consistent API.
+pros:
+  - Single OpenAI-compatible SDK & proxy server covering 100+ LLM providers
+  - Built-in fallbacks, load balancing, virtual API keys, and per-team spend limits
+  - Essential building block used under the hood by Aider, OpenHands, and many agents
+cons:
+  - Fast-moving codebase occasionally introduces provider edge-case regressions
+  - Enterprise SSO/RBAC governance features are gated behind paid tier
+best_for: Teams routing across OpenAI, Anthropic, Bedrock, Gemini, and local models via one API
+avoid_when: You only call a single provider and want zero extra proxy latency or ops
 use_cases:
   - gateway
   - multi-provider
   - cost-management
 related:
+  - openrouter
   - openai-api
   - anthropic-api
   - ollama
+  - open-webui
+last_verified: 2026-12

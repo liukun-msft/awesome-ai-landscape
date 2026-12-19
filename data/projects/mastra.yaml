@@ -1,0 +1,45 @@
+name: Mastra
+slug: mastra
+repo: mastra-ai/mastra
+website: https://mastra.ai
+category: framework
+subcategory: agent
+type: open-source
+language:
+  - TypeScript
+license: Apache-2.0
+pricing: open-source
+tags:
+  - agents
+  - typescript
+  - workflows
+  - rag
+  - mcp
+difficulty: beginner
+status: active
+review: >
+  All-in-one TypeScript AI agent framework built by the Gatsby team on top of Vercel AI SDK model providers.
+
+  Batteries-included with stateful workflows, agent memory, RAG, evals, MCP integration, and a built-in local
+  dev playground.
+
+  Best choice for full-stack TypeScript teams building complete AI backends without switching to Python.
+pros:
+  - Idiomatic TypeScript-first architecture covering agents, durable workflows, memory, and evals
+  - Built-in local studio playground lets you inspect traces and test tools instantly
+  - Native compatibility with Vercel AI SDK providers and Next.js / Node.js apps
+cons:
+  - Fast-moving project with evolving APIs compared to older Python frameworks
+  - TypeScript-only
+best_for: Full-stack JavaScript/TypeScript teams building production agent backends and workflows
+avoid_when: Your AI/ML engineering team is Python-native
+use_cases:
+  - agents
+  - workflow
+  - web-app
+related:
+  - vercel-ai-sdk
+  - langgraph
+  - pydantic-ai
+  - mcp-typescript-sdk
+last_verified: 2026-12

@@ -3,17 +3,40 @@ slug: vercel-ai-sdk
 repo: vercel/ai
 website: https://sdk.vercel.ai
 category: framework
-tags: [typescript, streaming, react, nextjs, frontend]
+subcategory: minimal
+type: open-source
+language:
+  - TypeScript
+license: Apache-2.0
+pricing: open-source
+tags:
+  - typescript
+  - streaming
+  - react
+  - nextjs
+  - frontend
 difficulty: beginner
 status: active
 review: |
   The go-to TypeScript toolkit for building AI-powered web apps with streaming UI.
   First-class support for React Server Components and multiple LLM providers.
   Best for frontend developers building chat interfaces and AI-powered web apps.
+pros:
+  - Gold-standard TypeScript ergonomics for streaming text, tool calls, and structured objects
+  - Seamless hooks for React, Next.js, Vue, Svelte, and Solid with 30+ model providers
+  - Zero vendor lock-in — runs anywhere Node/Edge runs, not just Vercel
+cons:
+  - Focused on app/UI primitives rather than heavy multi-agent orchestration (pair with Mastra)
+  - TypeScript/JavaScript only
+best_for: Full-stack web developers building responsive, streaming AI interfaces in TypeScript
+avoid_when: Your entire AI backend is written in Python
 use_cases:
   - chatbot
   - web-app
   - streaming
 related:
+  - mastra
   - langchain
   - openai-api
+  - anthropic-api
+last_verified: 2026-12

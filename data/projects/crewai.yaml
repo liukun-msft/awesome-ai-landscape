@@ -3,15 +3,39 @@ slug: crewai
 repo: crewAIInc/crewAI
 website: https://crewai.com
 category: framework
-tags: [agents, multi-agent, orchestration, python]
+subcategory: agent
+type: open-source
+language:
+  - Python
+license: MIT
+pricing: freemium
+tags:
+  - agents
+  - multi-agent
+  - orchestration
+  - python
 difficulty: intermediate
 status: active
 review: |
   Multi-agent orchestration framework with role-based agent design.
   Best for building teams of specialized agents that collaborate.
   Simple API makes multi-agent systems accessible to beginners.
+pros:
+  - Intuitive Role/Goal/Task mental model makes multi-agent demos very fast to build
+  - CrewAI Flows adds deterministic event-driven orchestration alongside autonomous crews
+  - Independent of LangChain core with active community templates
+cons:
+  - Prompt-driven multi-agent delegation can burn tokens and behave non-deterministically
+  - Debugging complex handoff failures requires careful tracing
+best_for: Quickly assembling role-based multi-agent teams for research, content, and ops workflows
+avoid_when: You need strict low-latency deterministic execution or type-safe minimal code
 use_cases:
   - multi-agent
   - automation
 related:
+  - langgraph
+  - autogen
+  - openai-agents-sdk
+  - pydantic-ai
   - langchain
+last_verified: 2026-12

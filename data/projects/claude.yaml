@@ -1,15 +1,39 @@
-name: Claude
+name: Anthropic Claude
 slug: claude
 repo: anthropics/anthropic-cookbook
+repo_note: Stars reflect anthropics/anthropic-cookbook (models are proprietary)
 website: https://www.anthropic.com
 category: llm
-tags: [claude, reasoning, long-context, safety]
+subcategory: proprietary
+type: commercial
+language:
+  - API
+license: Proprietary
+pricing: paid
+tags:
+  - claude
+  - reasoning
+  - long-context
+  - safety
 difficulty: beginner
 status: active
-review: |
-  Anthropic's flagship model family with industry-leading long context (200K tokens).
-  Claude excels at nuanced reasoning, careful instruction following, and safe outputs.
-  Best for complex analysis, coding, and tasks requiring careful judgment.
+review: >
+  Anthropic flagship model family prized by developers for software engineering, nuanced writing, and faithful
+  instruction following.
+
+  Offers large context windows, extended thinking, and native tool-use / MCP leadership.
+
+  Top commercial choice for coding agents and complex analytical workflows.
+pros:
+  - Industry-leading code generation, refactoring, and agentic tool use
+  - Clean, low-fluff instruction following on complex system prompts
+  - Available across Anthropic API, AWS Bedrock, and Google Vertex AI
+cons:
+  - Proprietary with relatively higher token costs at flagship tiers
+  - Stricter rate limits on new accounts compared to hyperscalers
+  - No self-hosted open-weight option
+best_for: Coding agents, long-document analysis, and precision instruction following
+avoid_when: You need ultra-cheap high-volume batch classification or on-prem open weights
 use_cases:
   - chatbot
   - coding
@@ -19,3 +43,5 @@ related:
   - anthropic-api
   - claude-code
   - gpt-4
+  - gemini
+last_verified: 2026-12

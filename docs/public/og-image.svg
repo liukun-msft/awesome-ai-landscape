@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#111C35"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="76%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="22%" cy="80%" r="35%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#93C5FD"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="630" rx="20" fill="url(#glow1)"/>
+  <rect width="1200" height="630" rx="20" fill="url(#glow2)"/>
+  <rect x="16" y="16" width="1168" height="598" rx="16" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Subtle background grid -->
+  <g stroke="#1E293B" stroke-opacity="0.45" stroke-width="1">
+    <line x1="680" y1="40" x2="680" y2="590"/>
+    <line x1="780" y1="40" x2="780" y2="590"/>
+    <line x1="880" y1="40" x2="880" y2="590"/>
+    <line x1="980" y1="40" x2="980" y2="590"/>
+    <line x1="1080" y1="40" x2="1080" y2="590"/>
+    <line x1="640" y1="120" x2="1150" y2="120"/>
+    <line x1="640" y1="220" x2="1150" y2="220"/>
+    <line x1="640" y1="320" x2="1150" y2="320"/>
+    <line x1="640" y1="420" x2="1150" y2="420"/>
+    <line x1="640" y1="520" x2="1150" y2="520"/>
+  </g>
+
+  <!-- Right side: Interactive Ecosystem Graph Illustration -->
+  <g stroke="#64748B" stroke-opacity="0.55" stroke-width="2">
+    <line x1="880" y1="285" x2="760" y2="165"/>
+    <line x1="880" y1="285" x2="1020" y2="170"/>
+    <line x1="880" y1="285" x2="740" y2="365"/>
+    <line x1="880" y1="285" x2="1055" y2="335"/>
+    <line x1="880" y1="285" x2="890" y2="465"/>
+    <line x1="760" y1="165" x2="905" y2="115"/>
+    <line x1="1020" y1="170" x2="905" y2="115"/>
+    <line x1="1020" y1="170" x2="1105" y2="245"/>
+    <line x1="1055" y1="335" x2="1105" y2="245"/>
+    <line x1="740" y1="365" x2="795" y2="490"/>
+    <line x1="890" y1="465" x2="795" y2="490"/>
+    <line x1="890" y1="465" x2="1035" y2="470"/>
+    <line x1="1055" y1="335" x2="1035" y2="470"/>
+    <line x1="760" y1="165" x2="695" y2="265"/>
+    <line x1="740" y1="365" x2="695" y2="265"/>
+  </g>
+
+  <!-- Highlighted learning path edges -->
+  <g stroke="#38BDF8" stroke-width="3" stroke-opacity="0.9">
+    <line x1="760" y1="165" x2="880" y2="285"/>
+    <line x1="880" y1="285" x2="1055" y2="335"/>
+    <line x1="1055" y1="335" x2="890" y2="465"/>
+  </g>
+
+  <!-- Graph nodes -->
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0" text-anchor="middle">
+    <circle cx="880" cy="285" r="28" fill="#3B82F6" stroke="#0F172A" stroke-width="3"/>
+    <text x="880" y="330">LangGraph</text>
+
+    <circle cx="760" cy="165" r="22" fill="#F59E0B" stroke="#0F172A" stroke-width="3"/>
+    <text x="760" y="203">Claude / GPT</text>
+
+    <circle cx="905" cy="115" r="18" fill="#F59E0B" stroke="#0F172A" stroke-width="3"/>
+    <text x="905" y="148">DeepSeek</text>
+
+    <circle cx="1020" cy="170" r="24" fill="#10B981" stroke="#0F172A" stroke-width="3"/>
+    <text x="1020" y="210">Claude Code</text>
+
+    <circle cx="1105" cy="245" r="18" fill="#10B981" stroke="#0F172A" stroke-width="3"/>
+    <text x="1105" y="278">Cline</text>
+
+    <circle cx="1055" cy="335" r="23" fill="#8B5CF6" stroke="#0F172A" stroke-width="3"/>
+    <text x="1055" y="374">FastMCP</text>
+
+    <circle cx="1035" cy="470" r="18" fill="#8B5CF6" stroke="#0F172A" stroke-width="3"/>
+    <text x="1035" y="504">Context7</text>
+
+    <circle cx="890" cy="465" r="22" fill="#6366F1" stroke="#0F172A" stroke-width="3"/>
+    <text x="890" y="503">Qdrant / vLLM</text>
+
+    <circle cx="795" cy="490" r="17" fill="#6366F1" stroke="#0F172A" stroke-width="3"/>
+    <text x="795" y="523">Langfuse</text>
+
+    <circle cx="740" cy="365" r="20" fill="#EC4899" stroke="#0F172A" stroke-width="3"/>
+    <text x="740" y="401">Mem0 / E2B</text>
+
+    <circle cx="695" cy="265" r="17" fill="#3B82F6" stroke="#0F172A" stroke-width="3"/>
+    <text x="695" y="298">PydanticAI</text>
+  </g>
+
+  <!-- Left side: Brand & Value Props -->
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <rect x="64" y="72" width="232" height="34" rx="17" fill="#1E293B" stroke="#334155"/>
+    <text x="180" y="94" font-size="14" font-weight="600" fill="#60A5FA" text-anchor="middle">INTERACTIVE AI DECISION GUIDE</text>
+
+    <text x="64" y="176" font-size="54" font-weight="800" fill="url(#titleGrad)">Awesome AI</text>
+    <text x="64" y="240" font-size="54" font-weight="800" fill="url(#titleGrad)">Landscape</text>
+
+    <text x="64" y="296" font-size="21" fill="#94A3B8">Cut through the AI hype with opinionated reviews,</text>
+    <text x="64" y="326" font-size="21" fill="#94A3B8">side-by-side comparisons &amp; a D3 architecture map.</text>
+
+    <!-- Stat pills -->
+    <g transform="translate(64, 368)">
+      <rect width="160" height="72" rx="12" fill="#1E293B" stroke="#334155"/>
+      <text x="20" y="34" font-size="26" font-weight="800" fill="#F8FAFC">70+</text>
+      <text x="20" y="56" font-size="13" fill="#94A3B8">Curated Projects</text>
+
+      <rect x="176" width="160" height="72" rx="12" fill="#1E293B" stroke="#334155"/>
+      <text x="196" y="34" font-size="26" font-weight="800" fill="#38BDF8">4 Guides</text>
+      <text x="196" y="56" font-size="13" fill="#94A3B8">Deep Comparisons</text>
+
+      <rect x="352" width="176" height="72" rx="12" fill="#1E293B" stroke="#334155"/>
+      <text x="372" y="34" font-size="26" font-weight="800" fill="#A78BFA">3-Step</text>
+      <text x="372" y="56" font-size="13" fill="#94A3B8">Stack Recommender</text>
+    </g>
+
+    <!-- Category Legend -->
+    <g transform="translate(64, 480)" font-size="13" fill="#CBD5E1">
+      <circle cx="8" cy="8" r="5" fill="#F59E0B"/><text x="20" y="13">LLMs</text>
+      <circle cx="86" cy="8" r="5" fill="#3B82F6"/><text x="98" y="13">Frameworks</text>
+      <circle cx="204" cy="8" r="5" fill="#10B981"/><text x="216" y="13">Agents</text>
+      <circle cx="288" cy="8" r="5" fill="#8B5CF6"/><text x="300" y="13">MCP (11+)</text>
+      <circle cx="394" cy="8" r="5" fill="#EC4899"/><text x="406" y="13">Skills</text>
+      <circle cx="468" cy="8" r="5" fill="#6366F1"/><text x="480" y="13">Infra</text>
+    </g>
+
+    <text x="64" y="556" font-size="15" font-weight="600" fill="#60A5FA">liukun-msft.github.io/awesome-ai-landscape</text>
+  </g>
+</svg>

@@ -3,17 +3,40 @@ slug: firecrawl
 repo: mendableai/firecrawl
 website: https://firecrawl.dev
 category: skill
-tags: [web-scraping, crawling, markdown, llm-ready]
+subcategory: tool-use
+type: open-source
+language:
+  - TypeScript
+  - Python
+license: AGPL-3.0
+pricing: freemium
+tags:
+  - web-scraping
+  - crawling
+  - markdown
+  - llm-ready
 difficulty: beginner
 status: active
 review: |
   API that crawls websites and converts them into clean, LLM-ready markdown.
   Handles JavaScript rendering, anti-bot bypassing, and structured data extraction.
   Best for building RAG pipelines that need to ingest web content.
+pros:
+  - Turns JS-heavy websites into clean, LLM-ready Markdown or structured JSON with one API call
+  - Built-in crawling, sitemaps, and anti-bot handling save weeks of scraper maintenance
+  - Offers native MCP server and integrations with LlamaIndex, LangChain, and Dify
+cons:
+  - Self-hosting requires multiple services (Redis/Playwright) and AGPL-3.0 compliance
+  - Hosted cloud credits can add up on massive recurring crawls
+best_for: Ingesting live documentation and web pages cleanly into RAG pipelines or agents
+avoid_when: You need interactive logged-in browser actions like clicking checkout flows
 use_cases:
   - scraping
   - rag
   - data-extraction
 related:
+  - unstructured
   - browser-use
-  - langchain
+  - llamaindex
+  - playwright-mcp
+last_verified: 2026-12

@@ -3,17 +3,38 @@ slug: flowise
 repo: FlowiseAI/Flowise
 website: https://flowiseai.com
 category: agent
-tags: [low-code, visual, drag-and-drop, chatflow]
+subcategory: platform
+type: open-source
+language:
+  - TypeScript
+license: Apache-2.0
+pricing: freemium
+tags:
+  - low-code
+  - visual
+  - drag-and-drop
+  - chatflow
 difficulty: beginner
 status: active
 review: |
   Drag-and-drop UI for building LLM flows and AI agents without coding.
   Built on top of LangChain with a visual node-based editor.
   Best for non-developers or teams wanting rapid prototyping of LLM workflows.
+pros:
+  - Permissive Apache-2.0 license with fast drag-and-drop LangChain/LlamaIndex visual builder
+  - Lightweight to self-host and embed as a chat widget or REST API
+  - Great visual teaching tool for understanding chains, tools, and memory
+cons:
+  - Visual node graphs get messy on complex production workflows
+  - Narrower enterprise governance and RAG management than Dify
+best_for: Rapid visual prototyping of LangChain flows and lightweight embeddable chatbots
+avoid_when: You need complex enterprise RBAC or code-first CI/CD engineering workflows
 use_cases:
   - chatbot
   - rag
   - workflow
 related:
   - dify
+  - n8n
   - langchain
+last_verified: 2026-12

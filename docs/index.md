@@ -3,78 +3,92 @@ layout: home
 
 hero:
   name: "Awesome AI Landscape"
-  tagline: "Curated reviews, interactive ecosystem map, and learning paths for 50+ AI projects"
+  tagline: "Opinionated pros/cons reviews, side-by-side comparisons, interactive D3 map & 3-step stack recommender for 70+ AI tools"
   actions:
     - theme: brand
       text: Explore the Ecosystem Map
       link: /landscape/
     - theme: alt
-      text: Start a Learning Path
-      link: /paths/build-chatbot
+      text: 3-Step Stack Recommender
+      link: /recommender/
+    - theme: alt
+      text: Side-by-Side Comparisons
+      link: /comparisons/
 
 features:
   - icon: "\uD83E\uDDE0"
     title: Large Language Models
-    details: "GPT-4, Claude, Gemini, Llama, Mistral, DeepSeek, Qwen — compare proprietary vs open-source, local vs cloud"
+    details: "GPT-4o/o-series, Claude, Gemini, DeepSeek V3/R1, Qwen, Llama, Mistral — proprietary vs open-weight trade-offs"
     link: /categories/llm
   - icon: "\uD83D\uDD27"
     title: App Frameworks
-    details: "LangChain, LlamaIndex, LangGraph, Dify, Haystack, Vercel AI SDK — pick the right tool for your use case"
+    details: "LangGraph, PydanticAI, Mastra, CrewAI, OpenAI Agents SDK, LlamaIndex, Vercel AI SDK, LiteLLM"
     link: /categories/framework
   - icon: "\uD83E\uDD16"
-    title: AI Agents
-    details: "Claude Code, Cursor, Aider, OpenHands, AutoGPT, n8n — coding agents, automation, and platforms"
+    title: AI Agents & Platforms
+    details: "Claude Code, Cursor, Codex CLI, Cline, Aider, OpenHands, Dify, n8n, Open WebUI"
     link: /categories/agent
   - icon: "\uD83D\uDD0C"
-    title: MCP Ecosystem
-    details: "Model Context Protocol — connect AI agents to any external tool with a universal standard"
+    title: MCP Ecosystem (11+ Tools)
+    details: "FastMCP, Official SDKs, Playwright MCP, Context7, GitHub MCP, MCP Inspector, Composio, mcp-go"
     link: /categories/mcp
   - icon: "\uD83E\uDDE9"
     title: Skills & Plugins
-    details: "Browser Use, Firecrawl, E2B, Instructor — give your agents superpowers with reusable capabilities"
+    details: "Browser Use, Firecrawl, E2B, Mem0, Unstructured, Instructor, Guardrails — reusable agent superpowers"
     link: /categories/skill
   - icon: "\uD83C\uDFD7\uFE0F"
     title: Infrastructure
-    details: "vLLM, ChromaDB, Weaviate, Langfuse, Ragas — model serving, vector databases, eval, and observability"
+    details: "Ollama, llama.cpp, vLLM, SGLang, Unsloth, pgvector, Qdrant, Milvus, Langfuse, Arize Phoenix, Ragas"
     link: /categories/infra
 ---
 
 <div class="home-content">
 
+## Side-by-Side Comparisons
+
+Skip the hype and compare the top contenders directly with clear engineering verdicts:
+
+| Guide | What's Compared |
+|-------|----------------|
+| **[AI Coding Agents Compared](/comparisons/coding-agents)** | Claude Code vs Cursor vs Codex CLI vs Cline vs Aider vs OpenHands |
+| **[AI Agent Frameworks Compared](/comparisons/agent-frameworks)** | LangGraph vs PydanticAI vs Mastra vs CrewAI vs AutoGen vs OpenAI Agents SDK |
+| **[Vector Databases for RAG](/comparisons/vector-databases)** | pgvector vs Qdrant vs Weaviate vs ChromaDB vs Milvus vs Pinecone |
+| **[Local & Production LLM Serving](/comparisons/llm-serving)** | Ollama vs llama.cpp vs vLLM vs SGLang vs TGI |
+
 ## Why Awesome AI Landscape?
 
-The AI ecosystem is exploding — new tools, frameworks, and models launch every week. This project helps you **cut through the noise**:
+The AI ecosystem ships faster than anyone can benchmark alone. This project is built as an **opinionated decision guide**, not another link dump:
 
 | Feature | What You Get |
 |---------|-------------|
-| **Opinionated Reviews** | Every project has a concise "when and why to use it" review, not just a description |
-| **Interactive Ecosystem Map** | Visualize how 50+ projects connect with a D3.js force-directed graph |
-| **5 Learning Paths** | Step-by-step guides from "Build a Chatbot" to "Deploy Your Own Model" |
-| **Always Updated** | Star counts refresh daily via GitHub Actions |
+| **Pros, Cons & "Avoid When"** | Every one of the 70+ projects includes honest trade-offs, languages, license, and pricing |
+| **Interactive Architecture Map** | D3.js graph with neighbor highlighting, inline decision drawer, search, and learning-path overlays |
+| **3-Step Stack Recommender** | Pick your goal, language, and deployment preference to generate a copyable Markdown stack |
+| **Live Star Counts** | Fresh GitHub stars fetched automatically on every daily Pages build |
 
 ## Learning Paths
 
-Not sure where to start? Follow a guided path:
+Not sure where to start? Follow a visual step-by-step path (or highlight it directly on the [Ecosystem Map](/landscape/)):
 
-- **[Build Your First AI Chatbot](/paths/build-chatbot)** — Beginner friendly, from API setup to deployment
-- **[Build an AI Agent](/paths/build-agent)** — Create agents that use tools and reason about tasks
-- **[Build a RAG Pipeline](/paths/build-rag)** — From document ingestion to answer quality evaluation
-- **[Deploy Your Own Open Model](/paths/deploy-open-model)** — Run Llama, Mistral, or DeepSeek locally or in production
-- **[Build a Coding Assistant](/paths/build-coding-assistant)** — Explore and compare AI-powered coding tools
+- **[Build Your First AI Chatbot](/paths/build-chatbot)** — Beginner friendly, from model gateway to streaming UI & tracing
+- **[Build an AI Agent](/paths/build-agent)** — Orchestration, FastMCP tools, browser/sandbox execution & memory
+- **[Build a RAG Pipeline](/paths/build-rag)** — Document ingestion, pgvector/Qdrant retrieval & Ragas quality evals
+- **[Deploy Your Own Open Model](/paths/deploy-open-model)** — Run locally with Ollama/llama.cpp, fine-tune with Unsloth, serve on vLLM/SGLang
+- **[Build a Coding Assistant](/paths/build-coding-assistant)** — Compare coding agents and supercharge them with Context7 & Playwright MCP
 
 </div>
 
 <style>
 .home-content {
-  max-width: 900px;
+  max-width: 920px;
   margin: 0 auto;
-  padding: 48px 24px;
+  padding: 40px 24px 64px;
 }
 
 .home-content h2 {
   border-top: 1px solid var(--vp-c-divider);
-  padding-top: 36px;
-  margin-top: 36px;
+  padding-top: 32px;
+  margin-top: 32px;
 }
 
 .home-content table {

@@ -1,20 +1,47 @@
-name: Qwen
+name: Qwen (Qwen2.5 / Qwen3)
 slug: qwen
 repo: QwenLM/Qwen2.5
 website: https://qwenlm.github.io
 category: llm
-tags: [open-source, multilingual, alibaba, coding]
+subcategory: open-source
+type: open-weights
+language:
+  - Python
+license: Apache-2.0
+pricing: open-source
+tags:
+  - open-source
+  - multilingual
+  - alibaba
+  - coding
 difficulty: intermediate
 status: active
-review: |
-  Alibaba's open-weight model family with strong multilingual and coding capabilities.
-  Qwen2.5 offers competitive performance across a wide range of model sizes (0.5B to 72B).
-  Best for multilingual applications and as a cost-effective open alternative.
+review: >
+  Alibaba Cloud open-weight model family spanning dense and MoE models from 0.5B edge sizes up to flagship
+  coding, reasoning, and vision-language models.
+
+  Industry-leading multilingual performance (especially English + Chinese + Asian languages) under mostly
+  Apache-2.0 licensing.
+
+  Best all-around open-weight lineup across local laptops and GPU clusters.
+pros:
+  - True Apache-2.0 licensing on most checkpoints with commercial clarity
+  - Top-tier multilingual and Qwen-Coder benchmarks across every parameter tier
+  - Dedicated VL (vision), Coder, and Math specialized variants
+cons:
+  - Model naming across dense, MoE, Instruct, and Thinking variants can feel crowded
+  - Largest MoE variants still require multi-GPU serving setups
+best_for: Multilingual apps, local coding models, and commercial open-weight deployments needing Apache-2.0
+avoid_when: You prefer a managed zero-ops commercial API with enterprise SLA
 use_cases:
   - multilingual
   - coding
   - local-deployment
 related:
-  - llama
   - deepseek
+  - llama
   - mistral
+  - ollama
+  - vllm
+  - llamacpp
+last_verified: 2026-12

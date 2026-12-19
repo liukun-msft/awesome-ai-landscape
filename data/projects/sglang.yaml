@@ -1,0 +1,48 @@
+name: SGLang
+slug: sglang
+repo: sgl-project/sglang
+website: https://sglang.io
+category: infra
+subcategory: serving
+type: open-source
+language:
+  - Python
+  - C++
+license: Apache-2.0
+pricing: open-source
+tags:
+  - serving
+  - inference
+  - radix-attention
+  - gpu
+  - high-throughput
+difficulty: advanced
+status: active
+review: >
+  Ultra-fast LLM and VLM serving engine pioneering RadixAttention for automatic KV-cache prefix reuse across
+  requests.
+
+  Delivers standout throughput on multi-turn agents, DeepSeek/Qwen MoE models, and constrained JSON
+  generation.
+
+  Top production peer to vLLM for latency-sensitive agentic workloads.
+pros:
+  - RadixAttention automatic prefix caching dramatically reduces TTFT on shared system prompts and RAG
+  - Blazing-fast constrained JSON/regex decoding via compressed finite-state machines
+  - First-class DeepSeek MoE, FP8, and disaggregated prefill/decode optimizations
+cons:
+  - Requires Linux data-center GPUs and solid inference ops expertise
+  - Smaller enterprise ecosystem than vLLM on niche hardware backends
+best_for: Production GPU clusters serving multi-turn agents, RAG, and high-volume structured JSON workloads
+avoid_when: You want simple local laptop inference (use Ollama or llama.cpp)
+use_cases:
+  - model-serving
+  - inference
+  - structured-output
+related:
+  - vllm
+  - tgi
+  - ollama
+  - deepseek
+  - qwen
+last_verified: 2026-12

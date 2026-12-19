@@ -3,17 +3,40 @@ slug: mistral
 repo: mistralai/mistral-inference
 website: https://mistral.ai
 category: llm
-tags: [open-source, efficient, european, moe]
+subcategory: open-source
+type: open-weights
+language:
+  - Python
+license: Apache-2.0
+pricing: freemium
+tags:
+  - open-source
+  - efficient
+  - european
+  - moe
 difficulty: intermediate
 status: active
 review: |
   European AI lab producing highly efficient open-weight models.
   Mixtral pioneered open-source Mixture of Experts, delivering strong performance at lower cost.
   Best for teams needing efficient, capable open models with commercial licensing.
+pros:
+  - Strong efficiency-to-size ratio and European GDPR-friendly hosted cloud
+  - Apache-2.0 licensing on core open models (Mistral, Mixtral, Pixtral)
+  - Excellent function-calling and code-focused Codestral models
+cons:
+  - Flagship Mistral Large models use non-OSI commercial licenses
+  - Fierce competition from Qwen and DeepSeek on raw open-weight benchmarks
+best_for: European enterprises and latency-sensitive deployments wanting compact Apache-2.0 models
+avoid_when: You need maximum frontier reasoning depth regardless of latency
 use_cases:
   - local-deployment
   - fine-tuning
   - coding
 related:
   - llama
+  - qwen
+  - deepseek
   - ollama
+  - vllm
+last_verified: 2026-12

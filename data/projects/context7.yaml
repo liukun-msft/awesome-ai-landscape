@@ -1,0 +1,46 @@
+name: Context7
+slug: context7
+repo: upstash/context7
+website: https://context7.com
+category: mcp
+subcategory: server
+type: open-source
+language:
+  - TypeScript
+license: MIT
+pricing: freemium
+tags:
+  - mcp
+  - documentation
+  - coding
+  - rag
+  - upstash
+difficulty: beginner
+status: active
+review: >
+  Popular MCP server by Upstash that injects version-accurate, up-to-date library documentation directly into
+  coding agents.
+
+  Eliminates hallucinated APIs and stale training-cutoff snippets when working with fast-moving frameworks.
+
+  One of the highest-ROI MCP servers you can add to Cursor, Claude Code, or Cline.
+pros:
+  - Immediately stops LLMs from generating deprecated Next.js, React, or SDK syntax
+  - One-line MCP setup across Cursor, Claude Code, Codex CLI, and Cline
+  - Indexes thousands of popular open-source libraries with version targeting
+cons:
+  - Depends on Upstash indexed doc corpus for niche or private internal libraries
+  - Adds an extra tool-call roundtrip before code generation
+best_for: Every developer using AI coding agents with fast-evolving frameworks and SDKs
+avoid_when: You need to query proprietary internal docs behind a corporate VPN
+use_cases:
+  - coding
+  - documentation
+  - tool-integration
+related:
+  - claude-code
+  - cursor
+  - cline
+  - codex-cli
+  - mcp-servers
+last_verified: 2026-12

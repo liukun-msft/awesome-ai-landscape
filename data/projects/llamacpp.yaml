@@ -1,0 +1,47 @@
+name: llama.cpp
+slug: llamacpp
+repo: ggml-org/llama.cpp
+website: https://github.com/ggml-org/llama.cpp
+category: infra
+subcategory: serving
+type: open-source
+language:
+  - C++
+license: MIT
+pricing: open-source
+tags:
+  - local
+  - cpp
+  - gguf
+  - quantization
+  - edge
+difficulty: intermediate
+status: active
+review: >
+  The foundational C/C++ LLM inference engine and creator of the GGUF quantization format powering local AI
+  everywhere (including Ollama).
+
+  Runs open models efficiently across CPUs, Apple Metal, NVIDIA CUDA, AMD ROCm, and Vulkan with zero heavy
+  dependencies.
+
+  Best choice for edge deployment, custom quantization, and embedding LLMs in native apps.
+pros:
+  - Runs practically anywhere — laptops, Raspberry Pi, mobile, hybrid CPU+GPU — with zero Python overhead
+  - Industry-standard GGUF quantization enables running huge models in tight RAM/VRAM budgets
+  - Includes built-in `llama-server` with OpenAI-compatible API and web UI
+cons:
+  - Not built for massive multi-user data-center GPU batching (use vLLM or SGLang)
+  - CLI flags and build backends require more tinkering than Ollama
+best_for: Edge/on-device AI, native C++/Rust app embedding, and power users tuning GGUF quantization
+avoid_when: You want one-command local model management (use Ollama) or multi-GPU cluster serving (use vLLM)
+use_cases:
+  - local-development
+  - edge-ai
+  - inference
+related:
+  - ollama
+  - vllm
+  - llama
+  - qwen
+  - deepseek
+last_verified: 2026-12

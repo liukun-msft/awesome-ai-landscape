@@ -3,17 +3,41 @@ slug: browser-use
 repo: browser-use/browser-use
 website: https://browser-use.com
 category: skill
-tags: [browser, automation, web-scraping, agent-tool]
+subcategory: tool-use
+type: open-source
+language:
+  - Python
+license: MIT
+pricing: freemium
+tags:
+  - browser
+  - automation
+  - web-scraping
+  - agent-tool
 difficulty: intermediate
 status: active
 review: |
   Library that gives AI agents the ability to control a web browser.
   Supports vision-based and DOM-based interaction with any website.
   Best for building agents that need to navigate, extract data from, or interact with websites.
+pros:
+  - Combines DOM structure + visual screenshots so LLM agents navigate real websites reliably
+  - Works with any major LLM and supports multi-tab workflows and form filling
+  - Huge community and active benchmark-driven improvements
+cons:
+  - Vision + DOM loops can be slow and token-heavy on complex sites
+  - Production scraping at scale still faces CAPTCHAs and anti-bot friction
+best_for: Autonomous Python agents performing multi-step browser tasks and QA flows
+avoid_when: >-
+  You only need clean web-to-Markdown scraping (use Firecrawl) or lightweight MCP browser control (use
+  Playwright MCP)
 use_cases:
   - web-automation
   - scraping
   - agent-tool
 related:
+  - playwright-mcp
+  - firecrawl
+  - e2b
   - langchain
-  - crewai
+last_verified: 2026-12
