@@ -1,0 +1,37 @@
+name: Orkas
+slug: orkas
+repo: Orkas-AI/Orkas
+website: "https://orkas.ai/?source=gh_ailndscp"
+category: agent
+subcategory: general
+type: open-source
+language:
+  - TypeScript
+  - JavaScript
+license: MIT
+pricing: freemium
+tags:
+  - local-first
+  - desktop
+  - multi-agent
+difficulty: beginner
+status: active
+review: |
+  Orkas is a desktop workspace for coordinating a project across multiple agents.
+  Its Commander splits a goal into tasks and hands work to specialists using the project's files and context.
+  The desktop workflow is designed for interactive project work; model and remote service configuration still determines where individual requests run.
+pros:
+  - Keeps project files and working context on the device by default
+  - Supports choosing a compatible model endpoint and coordinating different kinds of project work
+cons:
+  - Projects are operated through the desktop app
+  - Model usage can incur separate charges, depending on the configured provider
+best_for: Individuals coordinating research, writing, or analysis across a project's files
+avoid_when: You need to embed an agent runtime as a library in a server-side product
+use_cases:
+  - automation
+  - research
+  - workflow
+related:
+  - autogpt
+last_verified: "2026-12"

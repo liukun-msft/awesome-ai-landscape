@@ -92,7 +92,7 @@ Most awesome lists are endless walls of links without context. **Awesome AI Land
 </details>
 
 <details open>
-<summary><strong>AI Agents</strong> (13 projects) — Autonomous coding assistants, general agents, and visual workflow platforms</summary>
+<summary><strong>AI Agents</strong> (14 projects) — Autonomous coding assistants, general agents, and visual workflow platforms</summary>
 
 | Project | Stars / Type | Stack | Best For |
 |---|---|---|---|
@@ -109,6 +109,7 @@ Most awesome lists are endless walls of links without context. **Awesome AI Land
 | **[Continue](https://liukun-msft.github.io/awesome-ai-landscape/projects/continue-dev)** ([repo](https://github.com/continuedev/continue)) | ⭐ 36.7k | TypeScript | JetBrains users and privacy-sensitive teams wanting open-source IDE autocomplete & chat |
 | **[Cursor](https://liukun-msft.github.io/awesome-ai-landscape/projects/cursor)** ([repo](https://github.com/getcursor/cursor)) | Commercial | IDE | Developers who live in their IDE and want fast inline edits plus visual diff review |
 | **[SWE-agent](https://liukun-msft.github.io/awesome-ai-landscape/projects/swe-agent)** ([repo](https://github.com/princeton-nlp/SWE-agent)) | ⭐ 21.0k | Python | AI researchers and engineers building or benchmarking autonomous bug-fixing agents |
+| **[Orkas](https://liukun-msft.github.io/awesome-ai-landscape/projects/orkas)** ([repo](https://github.com/Orkas-AI/Orkas)) | ⭐ 6.4k | TypeScript, JavaScript | Individuals coordinating research, writing, or analysis across a project's files |
 
 </details>
 
