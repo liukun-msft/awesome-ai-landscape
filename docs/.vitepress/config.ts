@@ -39,7 +39,7 @@ export default defineConfig({
   ],
 
   themeConfig: {
-    logo: "/favicon.svg",
+    logo: "/logo.svg",
     nav: [
       { text: "Ecosystem Map", link: "/landscape/" },
       { text: "Stack Recommender", link: "/recommender/" },

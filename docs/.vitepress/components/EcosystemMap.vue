@@ -28,12 +28,12 @@ let lastWidth = 0;
 let resizeTimer: ReturnType<typeof setTimeout> | null = null;
 
 const categoryColors: Record<string, string> = {
-  llm: "#f59e0b",
-  framework: "#3b82f6",
-  agent: "#10b981",
-  mcp: "#8b5cf6",
-  skill: "#ec4899",
-  infra: "#6366f1",
+  llm: "#d97706",
+  framework: "#5672cd",
+  agent: "#0d9488",
+  mcp: "#7c6aef",
+  skill: "#db2777",
+  infra: "#0284c7",
 };
 
 const categories = (allData as any).categories || [];

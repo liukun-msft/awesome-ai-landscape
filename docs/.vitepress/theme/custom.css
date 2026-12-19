@@ -1,0 +1,22 @@
+:root {
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #3451b2 15%, #5672cd 55%, #7c6aef 100%);
+}
+
+.dark {
+  --vp-home-hero-name-background: linear-gradient(120deg, #e0e7ff 10%, #a8b1ff 55%, #c4b5fd 100%);
+}
+
+.VPNavBarTitle .logo {
+  height: 24px;
+  width: 24px;
+}
+
+.VPFeature {
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.VPFeature:hover {
+  border-color: var(--vp-c-brand-1);
+  transform: translateY(-2px);
+}

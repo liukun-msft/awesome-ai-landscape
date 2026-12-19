@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="brandGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5672cd"/>
+      <stop offset="55%" stop-color="#646cff"/>
+      <stop offset="100%" stop-color="#9499ff"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="12" y1="52" x2="52" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3e63dd"/>
+      <stop offset="100%" stop-color="#a8b1ff"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer subtle orbital ring -->
+  <circle cx="32" cy="32" r="24" stroke="url(#brandGrad)" stroke-width="2.5" stroke-opacity="0.32"/>
+
+  <!-- Constellation / landscape connection lines -->
+  <g stroke="url(#brandGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 40 L26 24 L39 34 L49 18"/>
+    <line x1="26" y1="24" x2="49" y2="18" stroke-opacity="0.38" stroke-width="2.2"/>
+    <line x1="16" y1="40" x2="39" y2="34" stroke-opacity="0.38" stroke-width="2.2"/>
+    <line x1="39" y1="34" x2="45" y2="47" stroke-opacity="0.65" stroke-width="2.5"/>
+  </g>
+
+  <!-- Nodes -->
+  <circle cx="16" cy="40" r="5" fill="#5672cd"/>
+  <circle cx="26" cy="24" r="6" fill="url(#accentGrad)"/>
+  <circle cx="39" cy="34" r="5.5" fill="#646cff"/>
+  <circle cx="49" cy="18" r="5" fill="#9499ff"/>
+  <circle cx="45" cy="47" r="3.8" fill="#a8b1ff"/>
+</svg>
